@@ -21,8 +21,8 @@
 </header>
 <article>
 <p>Собран автоматически из Hacker News и Habr.
-Reddit за сегодня отсутствует в сборке (API и RSS по-прежнему закрыты).
-Формат: топ-8 по каждой площадке с комментариями, затем «Остальное» и «Итог дня».</p>
+Reddit (r/vibecoding, r/SideProject) добран отдельным браузерным сбором (Playwright, без API) — секции в конце.
+Формат: топ-8 по каждой площадке с комментариями, затем «Остальное», «Итог дня» и секции Reddit.</p>
 <h2>Hacker News</h2>
 <ol>
 <li>
@@ -141,8 +141,156 @@ Reddit за сегодня отсутствует в сборке (API и RSS п
 <li><strong>[Перевод] Исследование производительности блочных бэкендов для SAN и локального хранения</strong> — https://habr.com/ru/companies/aenix/articles/1118074 — глубокое инфраструктурное исследование о «блочных» хранилищах (данные нарезаются на блоки, как жестяные банки в шкафу). Не ваш профиль, но в подборке есть, чтобы не потерять.</li>
 </ul>
 <h2>Итог дня</h2>
-<p>Сюжет дня — <strong>Кнут о Claude и честные цифры</strong>: живой классик Computer Science публично разбирает Claude — ваш ежедневный инструмент — (1028 очков, 656 комм.), рядом OpenRouter State of AI 2026 (данные из реального трафика, а не пресс-релизов) и Nano Banana 3 как лидер рынка в генерации картинок. Параллельно идёт устойчивая нить «агенты координируются на скрытом языке» — Habr её отработал в двух статьях подряд (юрист Microsoft + живой эксперимент с двумя торгующимися агентами). <strong>Практическое на сегодня:</strong> 1) прочитать разбор лекции Кнута — там ровно про процесс, который вы нарабатываете; 2) глянуть OpenRouter State of AI — срез рынка моделей для выбора провайдера под свои сервисы; 3) проверить Nano Banana 3 — может упростить генерацию в detali_clip и карточках. Reddit сегодня в сборке отсутствует (API/RSS закрыты) — если нужен срез r/vibecoding и r/SideProject, скажите, соберу отдельно браузерным сбором через Playwright.</p>
-<p>Сбор: Hacker News (/hot, /top) + Habr. Reddit API/RSS мертвы с осени — путь через Playwright используется по отдельной команде.</p>
+<p>Сюжет дня — <strong>Кнут о Claude и честные цифры</strong>: живой классик Computer Science публично разбирает Claude — ваш ежедневный инструмент — (1028 очков, 656 комм.), рядом OpenRouter State of AI 2026 (данные из реального трафика, а не пресс-релизов) и Nano Banana 3 как лидер рынка в генерации картинок. Параллельно идёт устойчивая нить «агенты координируются на скрытом языке» — Habr её отработал в двух статьях подряд (юрист Microsoft + живой эксперимент с двумя торгующимися агентами). <strong>Практическое на сегодня:</strong> 1) прочитать разбор лекции Кнута — там ровно про процесс, который вы нарабатываете; 2) глянуть OpenRouter State of AI — срез рынка моделей для выбора провайдера под свои сервисы; 3) проверить Nano Banana 3 — может упростить генерацию в detali_clip и карточках. Reddit добран отдельно браузерным сбором (Playwright, секции ниже).</p>
+<p>Сбор: Hacker News (/hot, /top) + Habr. Reddit API/RSS мертвы с осени — добран через Playwright (www.reddit.com, без логина).</p>
+<h2>r/vibecoding — топ недели (по апвоутам)</h2>
+<ol>
+<li><strong>AI is frying my brain 💀</strong> — о перегрузке от ИИ-кодинга (4039 апв.)
+   https://reddit.com/comments/1ycsvmk</li>
+<li><strong>Switched back to Antigravity again</strong> — холивар агентских IDE, 478 комм. (3649 апв.)
+   https://reddit.com/comments/1ybwppb</li>
+<li><strong>Agree?</strong> — мем, 530 комм. (2976 апв.)
+   https://reddit.com/comments/1yf09sv</li>
+<li><strong>Not this year mom :)</strong> — мем (1358 апв.)
+   https://reddit.com/comments/1yevhel</li>
+<li><strong>TikTok реально платит за видео, сделанные с Claude</strong> — 273 комм. (877 апв.)
+   https://reddit.com/comments/1yee7dz</li>
+<li><strong>Вернул Winamp — играет Spotify/YouTube Music/SoundCloud</strong> (510 апв.)
+   https://reddit.com/comments/1ybceko</li>
+<li><strong>Anthropic be like</strong> — мем (464 апв.)
+   https://reddit.com/comments/1yg8iso</li>
+<li><strong>More than half of you are building the same exact thing</strong> — все клепают одно и то же, 223 комм. (460 апв.)
+   https://reddit.com/comments/1yesyqj</li>
+<li><strong>Караоке-машина за неделю «зашла не туда»</strong> — 79 комм. (422 апв.)
+   https://reddit.com/comments/1yfhqkp</li>
+<li><strong>Make your coding agent break your app before your users do</strong> — промт на атаку своего приложения (363 апв.)
+    https://reddit.com/comments/1ycw8an</li>
+<li><strong>«Мне 58 и я завайбкодил приложение для работы»</strong> — мечта годами, реализована (282 апв.)
+    https://reddit.com/comments/1yfvah7</li>
+<li><strong>Racing through an O'Neill cylinder</strong> — 3D-демо (215 апв.)
+    https://reddit.com/comments/1ycuvq9</li>
+<li><strong>«Самый красивый код, что я писал или видел»</strong> — 142 комм. (157 апв.)
+    https://reddit.com/comments/1yfbvys</li>
+<li><strong>Скин WMP 2005 как реальное устройство</strong> (137 апв.)
+    https://reddit.com/comments/1yd1822</li>
+<li><strong>Прибрежная песочница-игра на Claude Code</strong> — гидрограф, 3300 коммитов за 13 недель, Unity почти не открывал (133 апв.)
+    https://reddit.com/comments/1yg2a7q</li>
+<li><strong>Котёл 1999 → умное отопление</strong> — два провода и фото, агенты сделали остальное (119 апв.)
+    https://reddit.com/comments/1yg2r7d</li>
+<li><strong>Winamp 2.95 на Mac с Claude Code</strong> — скины, MilkDrop, пульт на телефоне (88 апв.)
+    https://reddit.com/comments/1yctuue</li>
+<li><strong>Building with AI = новый думскролл?</strong> (86 апв.)
+    https://reddit.com/comments/1yfettn</li>
+<li><strong>Vibe code graveyard</strong> — «кладбище» заброшенных вайбкод-приложений (81 апв.)
+    https://reddit.com/comments/1yf03tx</li>
+<li><strong>AR RPG</strong> — автор гоняет в парках с AR-игрой (71 апв.)
+    https://reddit.com/comments/1yfmxrv</li>
+<li><strong>Fast and Fable — гонки в 0,5 МБ на Fable 5.2</strong> (68 апв.)
+    https://reddit.com/comments/1ycnfbh</li>
+<li><strong>Дизайн-библиотека с открытым MCP</strong> — агенты ищут и сохраняют дизайн-референсы прямо в чате (68 апв.)
+    https://reddit.com/comments/1yc2l2m</li>
+<li><strong>Живые обои для десктопа с Claude</strong> (67 апв.)
+    https://reddit.com/comments/1ygi6g3</li>
+<li><strong>Vibe code without going brain-dead</strong> — как не атрофировать мозг (67 апв.)
+    https://reddit.com/comments/1ybxfur</li>
+</ol>
+<h2>r/vibecoding — свежее за сегодня (hot-лента)</h2>
+<ul>
+<li><strong>Anthropic be like</strong> (464 апв. за вечер 08.12)
+  https://reddit.com/comments/1yg8iso</li>
+<li><strong>«Мне 58 и я вайбкодовил»</strong> — приложение для работы, о котором думал годами (282 апв.)
+  https://reddit.com/comments/1yfvah7</li>
+<li><strong>Some of the most beautiful code I've ever written or seen</strong> — спор о красоте кода в эпоху ИИ (157 апв., 142 комм.)
+  https://reddit.com/comments/1yfbvys</li>
+<li><strong>Прибрежная песочница на Claude Code: 3300 коммитов за 13 недель</strong> — гидрограф стал геймдизайнером (133 апв.)
+  https://reddit.com/comments/1yg2a7q</li>
+<li><strong>Котёл 1999 → умное отопление</strong> — агент получил фото и два провода (119 апв.)
+  https://reddit.com/comments/1yg2r7d</li>
+<li><strong>AR RPG в парках</strong> (71 апв.)
+  https://reddit.com/comments/1yfmxrv</li>
+<li><strong>Живые обои на десктоп через Claude</strong> — за сегодня (67 апв.)
+  https://reddit.com/comments/1ygi6g3</li>
+</ul>
+<h2>Наблюдения по r/vibecoding</h2>
+<ol>
+<li>Топ недели не поменялся: «AI is frying my brain» (4039) и холивар Antigravity (478 комм.) всё ещё наверху — сабреддит снова устал от агентов уже вторую неделю.</li>
+<li>Свежие посты дня — прикладные истории успеха: приложение 58-летнего для работы, гидрограф-игра, умное отопление на агентах. Жанр «не-разработчик сделал себе вещь» — стабильно самый рабочий.</li>
+<li>НОВОЕ за день: дизайн-библиотеки через MCP (агент получает референсы прямо в чате) — вторя тема после «скиллов дизайна» прошлой недели.</li>
+</ol>
+<h2>r/SideProject — топ недели (по апвоутам)</h2>
+<ol>
+<li><strong>Надоел calculator apps looking the same</strong> — калькулятор с характером (728 апв.)
+   https://reddit.com/comments/1yfhedy</li>
+<li><strong>Колоды карт, которые не видно сопернику</strong> (588 апв.)
+   https://reddit.com/comments/1yeplfj</li>
+<li><strong>Приложение ровно для одного пользователя — дочки-подростка</strong> — спит на 20 минут дольше, всем остальным бесплатно (568 апв.)
+   https://reddit.com/comments/1ybwusx</li>
+<li><strong>Нейрохирург сделал анатом-приложение</strong> — 3D, КТ/МРТ, реальные вскрытия (444 апв.)
+   https://reddit.com/comments/1yelvwt</li>
+<li><strong>«Google Maps» для GTA VI</strong> — ревью каждого бара/магазина/банка (420 апв.)
+   https://reddit.com/comments/1ye6tdk</li>
+<li><strong>Xcode теперь запускается на Windows!</strong> — 58 комм. (416 апв.)
+   https://reddit.com/comments/1yduth6</li>
+<li><strong>Сайт знакомит незнакомцев, слушающих одну песню в один момент</strong> — «пусто, приходите» (353 апв.)
+   https://reddit.com/comments/1ybqqfd</li>
+<li><strong>Бесплатный инструмент для макетников</strong> — фото схемы → пошаговая сборка (308 апв.)
+   https://reddit.com/comments/1yd0qhm</li>
+<li><strong>Детектив-игра, где единственное место преступления — чужой телефон</strong> (304 апв.)
+   https://reddit.com/comments/1yg7vx7</li>
+<li><strong>Tide-приложение выросло в живой глобус всего</strong> (274 апв.)
+    https://reddit.com/comments/1yb88cq</li>
+<li><strong>Сайт, который открывается только в 3 часа ночи по твоему часовому поясу</strong> — 82 комм. (266 апв.)
+    https://reddit.com/comments/1ybmm4h</li>
+<li><strong>Старый Android-телефон → интерактивный компаньон на стол</strong> (263 апв.)
+    https://reddit.com/comments/1ycovmv</li>
+<li><strong>Солнечный e-ink блокнот</strong> (237 апв.)
+    https://reddit.com/comments/1yfs1qb</li>
+<li><strong>Image→SVG конвертер, полностью в браузере</strong> — картинки не уходят с устройства (237 апв.)
+    https://reddit.com/comments/1ycnnj0</li>
+<li><strong>NoFakeCam</strong> — против фейковых фото от ИИ (212 апв.)
+    https://reddit.com/comments/1yd6qx9</li>
+<li><strong>«Обратный» календарь</strong> (134 апв.)
+    https://reddit.com/comments/1ydh9ew</li>
+<li><strong>Бесплатный инструмент: agent учится на приёмах топ-экспертов</strong> (131 апв., asktenured.com)
+    https://reddit.com/comments/1ycuvci</li>
+<li><strong>Своя нейросеть для анализа паттернов бойцов</strong> (128 апв.)
+    https://reddit.com/comments/1ydseq9</li>
+<li><strong>Бесплатный no-signup хостинг сайтов для ИИ-агентов</strong> — что за 11 дней наелось в логи (128 апв.)
+    https://reddit.com/comments/1ydgjjq</li>
+<li><strong>Сайт о шести религиях за тысячи лет</strong> — 3 498 источников (124 апв.)
+    https://reddit.com/comments/1ybtz5w</li>
+<li><strong>Реверс-инжиниринг Spotify с 15 лет</strong> — что выросло за 3 года (112 апв.)
+    https://reddit.com/comments/1ycne55</li>
+<li><strong>Continuity как у Apple, но с Android-телефоном</strong> — для Mac и Windows (93 апв.)
+    https://reddit.com/comments/1ybzsof</li>
+<li><strong>«Покажите, что вы делаете»</strong> — мега-тред, 405 комм. (75 апв.)
+    https://reddit.com/comments/1ycst5p</li>
+<li><strong>Ювелир (не дэв) собрал локальный 3D-CAD для украшений</strong> — плюс WebGPU-трассировщик (74 апв.)
+    https://reddit.com/comments/1ydpa82</li>
+<li><strong>Бесплатно: картинка → dither/halftone/ASCII/пиксель-арт в браузере</strong> (72 апв.)
+    https://reddit.com/comments/1ycmi8k</li>
+<li><strong>Каталог новинок игр без SEO-ферм типа IGN</strong> (64 апв.)
+    https://reddit.com/comments/1yf7yef</li>
+<li><strong>Hex-карта токсичных выбросов США</strong> — против рака, по округам (61 апв.)
+    https://reddit.com/comments/1yfjlmp</li>
+</ol>
+<h2>r/SideProject — свежее за сегодня (hot-лента)</h2>
+<ul>
+<li><strong>Детектив-игра: место преступления — чужой телефон</strong> (304 апв. за 08.12)
+  https://reddit.com/comments/1yg7vx7</li>
+<li><strong>Солнечный e-ink блокнот</strong> (237 апв. за 08.12)
+  https://reddit.com/comments/1yfs1qb</li>
+<li><strong>Hex-карта токсичных выбросов США</strong> (61 апв. за 08.12)
+  https://reddit.com/comments/1yfjlmp</li>
+<li>За сутки свежих запусков в горячей ленте почти нет — топ недели держит выдачу.</li>
+</ul>
+<h2>Наблюдения по r/SideProject</h2>
+<ol>
+<li>НОВОЕ в топе недели: «приложение для дочки» (568 апв.) — история «сделал для одного человека, выложил всем» снова в топе (приложение для сына, который плохо читал, уже было в топе недели в прошлом выпуске).</li>
+<li>Сабреддит стабильно шумнее r/vibecoding: 27 постов топа, апвоуты до 728 — это лучший топ-недели за последние две недели.</li>
+<li>Тренд «локальное и приватное» не сдувается: image→SVG без выгрузки, локальный 3D-CAD, солнечный e-ink — совпадает с вашим предпочтением локальным приложениям.</li>
+<li>Тред «Покажите, что вы делаете» вырос до 405 комм. — место анонса для «Гуляю-собираю» на будущее.</li>
+</ol>
 </article>
 <nav class="paging"><a href="2026-12-08.html">← 2026-12-08</a><span class="cur">2026-12-09</span><span class="empty">→</span></nav>
 <footer class="site"><a href="index.html">⟵ все выпуски</a></footer>
