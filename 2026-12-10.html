@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#faf9f6">
+<title>Дайджест 2026-12-10</title>
+<link rel="icon" href="icon-192.png" />
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<script src="theme.js" defer></script>
+<script src="sw-register.js" defer></script>
+</head>
+<body>
+
+<header class="site">
+  <a class="home" href="index.html">⟵ все выпуски</a>
+  <button class="theme" aria-label="Сменить тему">◐</button>
+</header>
+<article>
+<p>Собран автоматически из Hacker News и Habr.
+Reddit (r/vibecoding, r/SideProject) добран отдельным браузерным сбором (Playwright, без API) — секции в конце.
+Формат: топ-8 по каждой площадке с комментариями, затем «Остальное», «Итог дня» и секции Reddit.</p>
+<h2>Hacker News</h2>
+<ol>
+<li>
+<p><strong>GitHub Sponsors took a $1k fee on a $1k donation</strong> — 2121 / 478 комм.
+   <em>GitHub Sponsors срезал комиссию 1000 долларов с доната в 1000 долларов</em>
+   https://hyperknot.com/blog/github-sponsors-fee-bug/
+   Обсуждение: https://news.ycombinator.com/item?id=50837118
+   Комментарий: Автор донатил 1000 долларов разработчику через GitHub Sponsors (сервис спонсирования внутри GitHub), а система срезала комиссию целых 1000 — то есть всю сумму целиком. Лидер дня с огромным отрывом. Больше всего комментариев — про то, что «платёжные платформы» живут на автоматических пайплайнах, где одно неочевидное правило (налоги, лимиты страны) ломает весь платёж. Для вас это напоминание: если в своих сервисах будете принимать деньги — всегда закладывайте ручную проверку первых платежей и тестовый прогон с малой суммой.</p>
+</li>
+<li>
+<p><strong>Cloudflare's forced withdrawal of 1.1.1.1 from Belgium</strong> — 769 / 470 комм.
+   <em>Cloudflare вынужденно отозвал DNS 1.1.1.1 из Бельгии</em>
+   https://blog.cloudflare.com/1111-withdrawal-from-belgium/
+   Обсуждение: https://news.ycombinator.com/item?id=50836021
+   Комментарий: Cloudflare (крупнейший CDN и DNS-провайдер) рассказал историю: в Бельгии его резолвер 1.1.1.1 (DNS — «телефонная книга», переводящая имена сайтов в IP) упирался в блокировку из-за того, что трафик проходил как бельгийский и ловил запреты юрисдикции. Пришлось искусственно выдавливать запросы из страны. Для вас практично двумя способами: вы пишете парсеры и знаете, что гео-выдача искажает данные; и на вашем ноутбуке выбор DNS реально влияет на доступ к API сторонних сервисов.</p>
+</li>
+<li>
+<p><strong>Danish nonprofit Facebook alternative passed its two-year user goal in two days</strong> — 601 / 280 комм.
+   <em>Датская некоммерческая альтернатива Facebook за два дня прошла двухлетнюю цель по пользователям</em>
+   https://maccus.fr/en/theta-danish-social-network/
+   Обсуждение: https://news.ycombinator.com/item?id=50836606
+   Комментарий: Theta — датская некоммерческая соцсеть. За два дня она набрала столько пользователей, сколько планировала за два года. Обсуждение в комментариях — про то, что люди устали от алгоритмических лент и рекламных фильтров. Тема для вас по интересу: маленькое сообщество с чётким правилом («без алгоритма, без рекламы») растёт быстрее, чем «ещё одна площадка для всех». Прямо перекликается с вашей моделью ВК-сообщества — там вы тоже делаете контент под конкретную задачу, а не «для аудитории».</p>
+</li>
+<li>
+<p><strong>Olo – A whole desktop for Linux, in the spirit of BeOS</strong> — 536 / 261 комм.
+   <em>Olo — целый рабочий стол для Linux в духе BeOS</em>
+   https://olo-desktop.com/
+   Обсуждение: https://news.ycombinator.com/item?id=50829167
+   Комментарий: BeOS — легендарная операционная система 1990-х, которая славилась отзывчивостью и ушла с рынка в 2000-х не по вине качества. Авторы Olo воспроизводят этот дух поверх Linux. Чисто ностальгический проект, но HN любит такие: 261 комментарий про «почему современные десктопы тормозят, а старые системы летали». Если захотите отвлечься от учёбы — посмотреть демку на сайте приятно одним глазом.</p>
+</li>
+<li>
+<p><strong>Run iOS 27 as an App on Android</strong> — 437 / 146 комм.
+   <em>Запуск iOS 27 как приложения на Android</em>
+   https://github.com/tiann/iDroid
+   Обсуждение: https://news.ycombinator.com/item?id=50833569
+   Комментарий: tiann — автор KernelSU и VirtualApp, известный мастер контейнеров Android. В проекте iDroid система iOS 27 запускается на Android-телефоне в контейнере (контейнер — «приложение внутри приложения», со своей виртуальной средой). Пока ранние стадии и много ограничений, но технически это тот трюк «система как контейнер», который вы видели у Docker. Читается не как «установите и пользуйтесь», а как демонстрация инженерного уровня автора.</p>
+</li>
+<li>
+<p><strong>Qwen-SVG</strong> — 372 / 59 комм.
+   <em>Qwen-SVG</em>
+   https://github.com/QwenLM/Qwen-SVG
+   Обсуждение: https://news.ycombinator.com/item?id=50837516
+   Комментарий: Команда Qwen (Alibaba, одни из лидеров открытых моделей) выпустила модель, специализирующуюся на SVG — векторной графике, описываемой текстом. Это интересно вам по трём проектам сразу: «Чудики» вы делаете как SVG вручную в коде, карточки — через Three.js, а дизайн-задачи — через подсказки агенту. Модель, которая пишет SVG-код, может закрыть целый кусок «нарисуй иконку/иллюстрацию» без image-модели. Проверить стоит — она должна хорошо работать через OpenRouter/VseGPT как обычная LLM.</p>
+</li>
+<li>
+<p><strong>.NET Framework flaw lets unauthenticated attackers run code</strong> — 318 / 123 комм.
+   <em>Уязвимость .NET Framework: неавторизованный вызов удалённого кода</em>
+   https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce
+   Обсуждение: https://news.ycombinator.com/item?id=50828804
+   Комментарий: Cloudflare зафиксировал массово эксплуатируемую уязвимость в .NET Framework и ASP.NET (стек Microsoft для веб-серверов): «RCE» означает remote code execution — злоумышленник выполняет свой код на сервере без логина и пароля. Технически вас это напрямую не касается (вы не держите IIS), но это свежий пример «как выглядит сканер атаки в реальном мире» — в комментариях показывают сигнатуры запросов, по которым серверы можно ловить.</p>
+</li>
+<li>
+<p><strong>Meta's Universal Brain Model: one encoder for five brain devices, 113k hours</strong> — 307 / 188 комм.
+   <em>Универсальная модель мозга Meta: один энкодер на пять устройств, 113 тыс. часов данных</em>
+   https://github.com/facebookresearch/universal-brain
+   Обсуждение: https://news.ycombinator.com/item?id=50832741
+   Комментарий: Исследователи Meta открыли модель, которая одной сетью интерпретирует сигналы из пяти разных устройств записи мозговой активности (ЭЭГ, МЭГ, ECoG и т.д.), обучилась на 113 000 часов данных. Это не «прочитать мысли» из фильма, а серьёзный шаг к «универсальному переводчику» с мозга. Пока исследовательская область, но показывает направление: одна модель, обученная на разных источниках, часто умнее пяти узкоспециализированных.</p>
+</li>
+</ol>
+<h3>Остальное с HN</h3>
+<ul>
+<li><strong>Surviving the RAMpocalypse: swap, zram and zswap on Linux</strong> — 277 / 85 комм. <em>Выживание в РАМ-апокалипсис: swap, zram и zswap в Linux</em> — https://blog.bosscher.ch/posts/linux_memory_hierarchy/ — лонгрид про то, как Linux складывает память на диск и сжимает её (swap — файл подкачки, zram — сжатая подкачка в оперативке). Прямо вам на ноут: если Windows тормозит под нагрузкой, принцип тот же — «медленно, но не зависнуть». Читается для понимания того, что происходит при полке памяти.</li>
+<li><strong>Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)</strong> — 215 / 51 комм. <em>Fortinet подтвердила эксплуатируемый вживую обход авторизации в FortiManager (CVSS 9,6 из 10)</em> — https://www.fortiguard.com/psirt/FG-IR-26-290 — ещё одна серьёзная корпоративная уязвимость, уже использованная атакующими. Не ваш профиль, но стоит в подборке как «сторожевой»: такие вещи ломают инфраструктуру через «невидимые» админ-интерфейсы.</li>
+<li><strong>Vevo Is Ending Operations, but the Music Videos Will Remain</strong> — 209 / 102 комм. <em>Vevo закрывается, но музыкальные клипы останутся</em> — https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/ — Vevo, корпоративные клипы для YouTube, закрывается как отдельная компания — контент переезжает. Показательно: агрегатор с брендом закрыт, платформа-хост выживет. Ровно тот же урок, что вы видели с другими сервисами: «полезный контент» дешевле «еще один бренд-сайт».</li>
+<li><strong>Apple tests locking iPhone apps over missed device payments</strong> — 202 / 170 комм. <em>Apple тестирует блокировку приложений на iPhone при пропущенных платежах по рассрочке</em> — https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/ — контроверсия недели: если вы платите за iPhone в рассрочку и пропускаете платеж, часть приложений может перестать работать. Комментарии жаркие: где здесь граница «это ваше устройство» и «это устройство компании». В ваш мир это не идёт, но показывает, какой властью обладает платформодержатель.</li>
+<li><strong>Raspberry Pi 5 sees suspend to RAM support</strong> — 154 / 56 комм. <em>Raspberry Pi 5 наконец получил suspend to RAM</em> — https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/ — «спящий режим» (suspend to RAM — заснуть с сохранением всего в оперативке и почти без потребления энергии) наконец работает на малиночке. Классный пост для домашних автоматизаций: ваш будущий умный дом или бот может жить на Pi и почти не тратить электричество ночью.</li>
+<li><strong>Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall</strong> — 149 / 54 комм. <em>Перепрошил шесть окирпиченных роутеров Google WiFi за 7 долларов, «обруббер-дакив» Claude у каждой стены</em> — https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/ — автор вытащил из состояния «кирпич» (unbrick — оживить устройство, которое после неудачной прошивки выглядит мёртвым) шесть роутеров Google WiFi по цене 7 долларов за всё, и в этом процессе использовал Claude как «резиновую утку» (rubberducking — приём программиста: объяснять проблему вслух собеседнику/утке, пока в ходе объяснения самому не станет ясно решение). Отличный пример, как ИИ помогает даже в «железном» DIY.</li>
+<li><strong>Toaster – Turns whatever's playing into live Strudel code</strong> — 148 / 26 комм. <em>Toaster — превращает то, что играет, в живой код Strudel</em> — https://toaster.locust.lol — Strudel — язык «музыкального кода» (live coding музыки прямо в браузере). Toaster «слушает» трек и рисует его как код Strudel: играй и одновременно видишь, как это записано нотами-кодом. Просто красивая штука — хорошая маленькая демонстрация «инструмента, который объясняет то, что играет».</li>
+</ul>
+<h2>Habr</h2>
+<ol>
+<li>
+<p><strong>Как я собрал AI-ассистента для команды на одном VDS: Go, PostgreSQL, Telegram, MCP и пачка боевых граблей</strong>
+   https://habr.com/ru/articles/1118570
+   Комментарий: Автор разложил на схеме «одно VDS-сервер, скрипт на Go, база PostgreSQL, Telegram-бот, MCP-инструменты» и честно перечислил «грабли»: таймауты, потерянные ключи, неудобные MCP-серверы. Прямо в вашу тему «свои боты»: структура «бот → база → модель» у них и у вас одинаковая, а ошибки предсказуемо повторяются. Полезно прочитать «грабли» ДО того, как вы сами на них наступите — особенно про хранение ключей и лимиты запросов.</p>
+</li>
+<li>
+<p><strong>На свое первое ML-соревнование я пришел с Claude Code и выиграл трек Cloud.ru</strong>
+   https://habr.com/ru/companies/cloud_ru/articles/1118528
+   Комментарий: Человек без ML-бэкграунда пришёл на соревнование по машинному обучению с Claude Code и выиграл трек Cloud.ru. Разбор, что именно он делал агентом (базовые линии, сабмиты, валидация), и где модели ошибались. Прямо ваша траектория: агент усиливает систематизм, а не «интеллект». Это хорошая мотивационная ссылка на момент, когда вы засомневаетесь в «могу ли я без фундамента» — у автора фундамента тоже не было.</p>
+</li>
+<li>
+<p><strong>Компании используют на 89% больше ИИ-токенов, а платят почти столько же. Как работает парадокс Джевонса</strong>
+   https://habr.com/ru/companies/speshu_ai/articles/1118512
+   Комментарий: Парадокс Джевонса — экономический принцип: когда что-то становится дешевле, потребление растёт настолько, что общий счёт почти не меняется (или растёт). Здесь — точная аналогия на ИИ: модели дешевле, компании жгут на 89% больше токенов, платят столько же. Для вас это предсказание ваших будущих сервисов: дешёвая модель не означает «проект убыточным не станет», надо закладывать монитор расходов и кэширование с первого дня.</p>
+</li>
+<li>
+<p><strong>Как мы за два месяца собрали ИИ-аналитика и почему просто «подключить LLM к базе» не работает</strong>
+   https://habr.com/ru/companies/flowwow/articles/1118478
+   Комментарий: Команда Flowwow описывает свой «ИИ-аналитика» (агент, который сам делает выборки по базе и отвечает на вопросы бизнес-команды) — и разъясняет, почему «просто» подключить модель к базе не выходит: модель ошибается, нет метаданных, нет проверки результата. Для вас: любой бот, который что-то «думает» по данным, должен идти с валидацией и описанием схемы — те же принципы, что в вашем resume_match_pilot, где скор правил, а вердикт — модель.</p>
+</li>
+<li>
+<p><strong>Люди неправильно понимают, что меняет ИИ</strong>
+   https://habr.com/ru/articles/1118552
+   Комментарий: Автор разбивает популярные «ИИ заменит людей / ИИ не заменит никого»: на деле, по нему, ИИ не меняет «кто работает», а меняет «сколько стоит копировать чужое решение» и «сколько стоит проверить гипотезу». Отсюда и рост вайбкодинга: у вас есть идея — цена пробы упала в разы. Хорошая рамка для оценки ваших будущих сервисов: искать нишу, где «пробовать» раньше было дорого, а теперь дёшево.</p>
+</li>
+<li>
+<p><strong>Как не спалить свой IP перед AI-провайдерами: гонка DNS, AnyConnect и две сессии WFP</strong>
+   https://habr.com/ru/articles/1118526
+   Комментарий: Автор разбирает, как его IP «прогорел» перед сервисами из-за одновременных прокси/VPN-туннелей (WFP — Windows Filtering Platform, фреймворк фильтрации трафика в Windows). Для вас практично: если вы используете VPN вместе с доступом к AI-провайдерам, их антиабуз может «запомнить» реальный IP. Тема прямо связана с вашими планами использования OpenRouter/VseGPT — стоит прочитать, чтобы осознанно выбрать схему доступа.</p>
+</li>
+<li>
+<p><strong>Kasya-embed-150M: русский эмбеддер на 150M параметров, первый на ruMTEB среди моделей до 1B</strong>
+   https://habr.com/ru/articles/1118568
+   Комментарий: Эмбеддер (embedding-модель — превращает текст в вектор чисел, чтобы сравнивать «смыслы») на русском, крошечный — 150 млн параметров — и лидирует в бенчмарке ruMTEB среди моделей до 1B. Для вас: такие модели — база любого «поиска по смыслу» (у вас они понадобятся, если решите искать по записям дайджестов или отзывам). То, что такая модель лёгкая, значит: её можно гонять даже на вашем ноутбуке без GPU.</p>
+</li>
+<li>
+<p><strong>Дневник 1С-разработчика об ИИ. Запись 2: как работать с GPT и DeepSeek на выгрузке конфигурации</strong>
+   https://habr.com/ru/companies/infostart/articles/1118476
+   Комментарий: Продолжение дневника ИИ-адаптации в консервативной нише 1С: автор показывает рабочую схему «выгрузил конфигурацию → скормил модели → получил разбор». Ниша старая, но механика универсальна: сначала механическое извлечение данных, потом модель поверх. Точно так же у вас устроен парсер вакансий или выгрузка дайджестов — эта статья подтверждает, что «скрипт до, модель после» — правильный порядок.</p>
+</li>
+</ol>
+<h3>Остальное с Habr</h3>
+<ul>
+<li><strong>Как Imperialism считает ход ИИ. От дипломатии и рынка до армии и следующего квартала</strong> — https://habr.com/ru/articles/1118584 — разбор логики ИИ в классической стратегии Imperialism: как считаются ходы дипломатии, рынка и армии. Красивый пример «правил вместо нейросетей» — для понимания, что агент ≠ всегда LLM.</li>
+<li><strong>Отвлекитесь от шума, создаваемого ИИ, с помощью Vivaldi Radio</strong> — https://habr.com/ru/companies/vivaldi/articles/1118582 — лёгкий промо-пост про радио в браузере Vivaldi. Занимательно, но без серьёзной цены.</li>
+<li><strong>От dial-up до нейросетей на ESP32: лучшие статьи и авторы ноября</strong> — https://habr.com/ru/companies/timeweb/articles/1118562 — дайджест ХМП от Timeweb. Хорошая «подборка в подборке», если ищете выходной чтиво.</li>
+<li><strong>Знания — фундамент, ИИ — в помощь: Хабр и Yandex SourceCraft запускают сезон Back to Basics</strong> — https://habr.com/ru/specials/1117350 — соревнования по «базе» (алгоритмы, работа с данными) с ИИ-ассистентами в руках. Интересно как повод потренироваться в безопасной среде — можно присмотреться позже.</li>
+<li><strong>Занимательный искусственный интеллект. Истории, о которых редко вспоминают</strong> — https://habr.com/ru/companies/hostkey/articles/1118502 — обзорная статья про историю ИИ. Хорошо для контекста, если хотите понять «откуда этот нейросетевой шум взялся».</li>
+<li><strong>Обзор MWS AI Cowork: ИИ-агент для решения офисных задач</strong> — https://habr.com/ru/companies/ru_mts/articles/1118466 — российский агент в стиле «рабочий стол с ИИ» от МТС. Полезно глянуть, как такие продукты показывают «агент» пользователю — вы можете позже строить похожие интерфейсы.</li>
+<li><strong>Почему ИИ до сих пор не в каждом промышленном роботе? Проводим эксперимент</strong> — https://habr.com/ru/companies/sberbank/articles/1118492 — Сбербанк проверяет, почему промышленные роботы «не умные». Увлекательный разбор, если любите «почему так медленно».</li>
+</ul>
+<h2>Итог дня</h2>
+<p>Сюжет дня — <strong>деньги и доверие в цифровой инфраструктуре</strong>: GitHub Sponsors срезал комиссию в 100% доната (2121 очко — лидер, 478 комм.), Cloudflare отзывает DNS из целой страны, потому что границы юрисдикций «душат» трафик, и на фоне этого — тихие новости «модель Qwen научилась писать SVG», которая для вашего набора проектов значимее обоих скандалов. На Хабре день прошёл под лозунгом «агенты на малых ресурсах»: AI-ассистент на одном VDS, ИИ-аналитик у Flowwow, эмбеддер Kasya-150M — всё про то, что «взрослый» сервис с агентом теперь собирается на одном дешёвом сервере. <strong>Практическое на сегодня:</strong> 1) глянуть Qwen-SVG — она может закрыть часть ваших задач с графикой (иконки, иллюстрации) как обычная текстовая модель через OpenRouter; 2) прочитать статью про AI-ассистента на VDS — это буквально черновик вашего будущего «свой бот»; 3) запомнить парадокс Джевонса — расход токенов в ваших проектах надо считать с первого дня, а не «когда упадёт». Reddit добран отдельно браузерным сбором (Playwright, секции ниже).</p>
+<p>Сбор: Hacker News (/hot, /top) + Habr. Reddit API/RSS мертвы с осени — добран через Playwright (www.reddit.com, без логина).</p>
+<h2>r/vibecoding — топ недели (по апвоутам)</h2>
+<ol>
+<li><strong>AI is frying my brain</strong> — о перегрузке от ИИ-кодинга, 117 комм. (4213 апв.)
+   https://reddit.com/comments/1ycsvmk</li>
+<li><strong>Agree?</strong> — мем, 553 комм. (3273 апв.)
+   https://reddit.com/comments/1yf09sv</li>
+<li><strong>Not this year mom :)</strong> — мем, 48 комм. (1477 апв.)
+   https://reddit.com/comments/1yevhel</li>
+<li><strong>TikTok реально платит за видео, сделанные с Claude</strong> — 280 комм. (976 апв.)
+   https://reddit.com/comments/1yee7dz</li>
+<li><strong>Anthropic be like</strong> — мем, 32 комм. (658 апв.)
+   https://reddit.com/comments/1yg8iso</li>
+<li><strong>More than half of you are building the same exact thing</strong> — все клепают одно и то же, 229 комм. (488 апв.)
+   https://reddit.com/comments/1yesyqj</li>
+<li><strong>Караоке-машина за неделю — «зашла не туда»</strong> — 86 комм. (452 апв.)
+   https://reddit.com/comments/1yfhqkp</li>
+<li><strong>«Мне 58 и я завайбкодил приложение для работы»</strong> — мечта годами, реализована, 36 комм. (386 апв.)
+   https://reddit.com/comments/1yfvah7</li>
+<li><strong>Make your coding agent break your app before your users do</strong> — промт: пусть агент побьёт твоё приложение раньше пользователей (383 апв.)
+   https://reddit.com/comments/1ycw8an</li>
+<li><strong>«Самый красивый код, что я писал или видел»</strong> — 223 комм. (331 апв.)
+    https://reddit.com/comments/1yfbvys</li>
+<li><strong>Racing through an O'Neill cylinder</strong> — 3D-демо полёта через космический цилиндр (226 апв.)
+    https://reddit.com/comments/1ycuvq9</li>
+<li><strong>Прибрежная песочница-игра на Claude Code</strong> — гидрограф → геймдизайнер, 3300 коммитов за 13 недель (205 апв.)
+    https://reddit.com/comments/1yg2a7q</li>
+<li><strong>This is how you get bitcoin dips</strong> — мем (196 апв.)
+    https://reddit.com/comments/1yg9jfv</li>
+<li><strong>Any day now ...</strong> — мем (175 апв.)
+    https://reddit.com/comments/1ycfn5p</li>
+<li><strong>Скин WMP 2005 как реальное устройство</strong> (157 апв.)
+    https://reddit.com/comments/1yd1822</li>
+<li><strong>Котёл 1999 года → умное отопление</strong> — два провода и фото, дальше всё сделал агент (137 апв.)
+    https://reddit.com/comments/1yg2r7d</li>
+<li><strong>Живые обои для десктопа с Claude</strong> (125 апв.)
+    https://reddit.com/comments/1ygi6g3</li>
+<li><strong>Трекер недельного расхода ИИ-подписок</strong> (118 апв.)
+    https://reddit.com/comments/1ygi52p</li>
+<li><strong>Список приложений для людей с ADHD</strong> (107 апв.)
+    https://reddit.com/comments/1ygsdq7</li>
+<li><strong>Вайбкод-лаунчер для Ford Focus 2007</strong> (96 апв.)
+    https://reddit.com/comments/1ygzdkg</li>
+<li><strong>Building with AI = новый думскролл?</strong> — 62 комм. (90 апв.)
+    https://reddit.com/comments/1yfettn</li>
+<li><strong>Winamp 2.95 на Mac с Claude Code</strong> — скины, MilkDrop, пульт на телефоне (89 апв.)
+    https://reddit.com/comments/1yctuue</li>
+<li><strong>Vibe code graveyard</strong> — «кладбище» заброшенных вайбкод-приложений (84 апв.)
+    https://reddit.com/comments/1yf03tx</li>
+<li><strong>AR RPG</strong> — автор гоняет в парках с AR-игрой (74 апв.)
+    https://reddit.com/comments/1yfmxrv</li>
+<li><strong>Fast and Fable — гонки в 0,5 МБ на Fable 5.2</strong> — 47 комм. (68 апв.)
+    https://reddit.com/comments/1ycnfbh</li>
+<li><strong>Дизайн-библиотека с открытым MCP</strong> — агенты ищут и сохраняют дизайн-референсы прямо в чате (67 апв.)
+    https://reddit.com/comments/1yc2l2m</li>
+</ol>
+<h2>r/vibecoding — свежее за сегодня (hot-лента)</h2>
+<ul>
+<li><strong>Misanthropic ceo ratio'd</strong> — мем-пост, «ratio» — когда ответов критики больше, чем апвоутов самого поста (141 апв., 18 комм.)
+  https://reddit.com/comments/1yhioum</li>
+<li><strong>Mech battle</strong> — анимация боевого меха (41 апв.)
+  https://reddit.com/comments/1yhe9uw</li>
+<li><strong>Что вы начали делать, пока агент кодит?</strong> — тред-обсуждение, 50 комм. (27 апв.)
+  https://reddit.com/comments/1yh6lpd</li>
+<li><strong>Клод + Фигма + Mobbin = ребёнок...</strong> — инструмент, который делает UI-снимки «глазами» дизайн-библиотек, 9 комм. (23 апв.)
+  https://reddit.com/comments/1ygzsfj</li>
+<li><strong>r/vibecoding weekly showcase</strong> — недельный тред показа проектов, 54 комм. (14 апв.)
+  https://reddit.com/comments/1yhjex1</li>
+<li><strong>144 км² браузерной игры «на родину по голосу»</strong> — собрал почти только голосом за три недели и меньше 100 долларов (12 апв.)
+  https://reddit.com/comments/1yhh6et</li>
+<li><strong>Полноценная аркада за 3 месяца «в свободное время»</strong> — Codex + Claude Code, 1100 коммитов, 109 «вселенных», 22 комм. о том, как держал агентов на рельсов (12 апв.)
+  https://reddit.com/comments/1ygwsx8</li>
+<li><strong>Лёгкий трей-апп Windows: напоминание о бесплатных играх в Steam/Epic/GOG</strong> (5 апв.)
+  https://reddit.com/comments/1yhjuu8</li>
+<li><strong>ARPG в браузере: заклинания из слов, которые роняют монстры</strong> (5 апв.)
+  https://reddit.com/comments/1yhmzla</li>
+<li><strong>Flight Sim 2024 разочаровал физикой — сделали свою, Fable 5.2 + Opus 5.5</strong> (4 апв.)
+  https://reddit.com/comments/1yhmaks</li>
+</ul>
+<h2>Наблюдения по r/vibecoding</h2>
+<ol>
+<li>Топ недели не сдвинулся: «AI is frying my brain» (4213) и мем «Agree?» (553 комм.) всё ещё наверху — сабреддит третий день живёт мемами и усталостью от ИИ, а не тех-новостями.</li>
+<li>Свежее за сегодня — прикладные истории: браузерная игра «по голосу» за 100 долларов, полноценная аркада за три месяца на Codex+Claude, свой flight sim на Fable. Тренд «не-разработчик или лёгкий стек → большая штука за копейки» — точнее некуда.</li>
+<li>НОВОЕ за день: связка «Claude + Figma + Mobbin» (агент, который изучает дизайн-референсы) — совпадает с MCP-модой дизайн-библиотеки из топа недели; тема «агент учится на чужом дизайне» вторая неделю растёт.</li>
+</ol>
+<h2>r/SideProject — топ недели (по апвоутам)</h2>
+<ol>
+<li><strong>Надоел calculator apps looking the same</strong> — калькулятор с характером, 139 комм. (806 апв.)
+   https://reddit.com/comments/1yfhedy</li>
+<li><strong>Микро-3D-графический движок для своего iOS-приложения</strong> — 104 комм. (727 апв.)
+   https://reddit.com/comments/1ygwj9b</li>
+<li><strong>Колоды карт, которые не видно сопернику</strong> (644 апв.)
+   https://reddit.com/comments/1yeplfj</li>
+<li><strong>Windows-десктоп → аквариум, где приложения-пожиратели памяти становятся китами</strong> — 64 комм. (556 апв.)
+   https://reddit.com/comments/1yguyh1</li>
+<li><strong>Нейрохирург сделал анатом-приложение</strong> — 3D, КТ/МРТ, реальные вскрытия (464 апв.)
+   https://reddit.com/comments/1yelvwt</li>
+<li><strong>Xcode теперь запускается на Windows!</strong> — 58 комм. (459 апв.)
+   https://reddit.com/comments/1yduth6</li>
+<li><strong>«Google Maps» для GTA VI</strong> — ревью каждого бара/магазина/банка, 64 комм. (446 апв.)
+   https://reddit.com/comments/1ye6tdk</li>
+<li><strong>Детектив-игра: единственное место преступления — чужой телефон</strong> (355 апв.)
+   https://reddit.com/comments/1yg7vx7</li>
+<li><strong>Бесплатный инструмент для макетников</strong> — фото схемы → пошаговая сборка (318 апв.)
+   https://reddit.com/comments/1yd0qhm</li>
+<li><strong>Солнечный e-ink блокнот</strong> (266 апв.)
+    https://reddit.com/comments/1yfs1qb</li>
+<li><strong>Старый Android-телефон → интерактивный компаньон на стол</strong> (266 апв.)
+    https://reddit.com/comments/1ycovmv</li>
+<li><strong>Image→SVG конвертер, полностью в браузере</strong> — картинки не покидают устройство (245 апв.)
+    https://reddit.com/comments/1ycnnj0</li>
+<li><strong>NoFakeCam</strong> — против ИИ-фейков в фото, 75 комм. (242 апв.)
+    https://reddit.com/comments/1yd6qx9</li>
+<li><strong>«Обратный» календарь</strong> — 62 комм. (144 апв.)
+    https://reddit.com/comments/1ydh9ew</li>
+<li><strong>Своя нейросеть для анализа паттернов бойцов</strong> (134 апв.)
+    https://reddit.com/comments/1ydseq9</li>
+<li><strong>Бесплатный инструмент: ваш агент учится на приёмах топ-экспертов</strong> (133 апв.)
+    https://reddit.com/comments/1ycuvci</li>
+<li><strong>No-signup хостинг сайтов для ИИ-агентов — что наелось в логи за 11 дней</strong> (128 апв.)
+    https://reddit.com/comments/1ydgjjq</li>
+<li><strong>Реверс-инжиниринг Spotify с 15 лет</strong> — что выросло за 3 года (115 апв.)
+    https://reddit.com/comments/1ycne55</li>
+<li><strong>Continuity как у Apple, но с Android-телефоном</strong> — для Mac и Windows (95 апв.)
+    https://reddit.com/comments/1ybzsof</li>
+<li><strong>Бесплатный PDF-редактор на Rust, 100% в браузере</strong> — против Smallpdf/iLovePDF (83 апв.)
+    https://reddit.com/comments/1ygvlwe</li>
+<li><strong>Ювелир (не дэв) собрал локальный 3D-CAD для украшений + WebGPU-трассировщик</strong> (80 апв.)
+    https://reddit.com/comments/1ydpa82</li>
+<li><strong>«Покажите, что вы делаете»</strong> — мега-тред, 413 комм. (75 апв.)
+    https://reddit.com/comments/1ycst5p</li>
+<li><strong>MMO за 4,99 долл. в месяц — ещё два месяца продержусь</strong>, 226 комм. (74 апв.)
+    https://reddit.com/comments/1yd4qfl</li>
+<li><strong>Картинка → dither/halftone/ASCII/пиксель-арт в браузере</strong> (72 апв.)
+    https://reddit.com/comments/1ycmi8k</li>
+<li><strong>Каталог новинок игр без SEO-ферм типа IGN</strong> (67 апв.)
+    https://reddit.com/comments/1yf7yef</li>
+<li><strong>2048³ — «на 12 лет поздно на вечеринку 2048»</strong> (64 апв.)
+    https://reddit.com/comments/1ygs8ro</li>
+<li><strong>Hex-карта токсичных выбросов США и ставок рака по округам</strong> (63 апв.)
+    https://reddit.com/comments/1yfjlmp</li>
+</ol>
+<h2>r/SideProject — свежее за сегодня (hot-лента)</h2>
+<ul>
+<li><strong>Первые 100 пользователей за две недели</strong> — постинг в 30 сабов: что сработало, за что банили меньше чем за минуту, 55 комм. (24 апв.)
+  https://reddit.com/comments/1yh8qvn</li>
+<li><strong>Лекции на 2 часа → чистый PDF с таймкодами</strong> — локальное Chrome-расширение для подготовки к экзаменам (22 апв.)
+  https://reddit.com/comments/1yh6kmf</li>
+<li><strong>100% оффлайн Android-приложение: блокирует Instagram/YouTube, пока не решишь задачу уровня JEE/NEET</strong> — без обмана через Google Lens и Split-Screen (21 апв.)
+  https://reddit.com/comments/1yh9y4l</li>
+<li><strong>Биологический возраст по опубликованной формуле долголетия</strong> — без регистрации (15 апв.)
+  https://reddit.com/comments/1yhj34f</li>
+<li><strong>Спокойная kanban-доска поверх всех окон</strong> — Windows + Mac (15 апв.)
+  https://reddit.com/comments/1yhfy9c</li>
+<li><strong>Нарисуй букву по памяти — сайт найдёт, что это за шрифт из Google Fonts</strong> (13 апв.)
+  https://reddit.com/comments/1yhdbz3</li>
+<li><strong>Rilievo — приключения на улице в миниатюрные 3D-модели</strong> (12 апв.)
+  https://reddit.com/comments/1yhg28h</li>
+<li><strong>CLI, который ловит, когда README врёт</strong> — 16 комм. (10 апв.)
+  https://reddit.com/comments/1yh0nc7</li>
+<li><strong>81 бесплатный бизнес-инструмент в браузере</strong> — счета, сметы, калькуляторы без регистрации (8 апв.)
+  https://reddit.com/comments/1yhbqtg</li>
+</ul>
+<h2>Наблюдения по r/SideProject</h2>
+<ol>
+<li>НОВОЕ в топе дня: пост «первые 100 пользователей из 30 сабов» (24 апв., 55 комм.) — редкий жанр «честный разбор дистрибуции» вместо «я сделал штуку». Полезно вашему проекту «Гуляю-собираю»: там прямо таблица, куда писать можно, а где банили.</li>
+<li>Сабреддит по-прежнему шумный и тёплый к «локальному и приватному»: PDF-редактор в браузере, image→SVG без выгрузки, био-возраст без регистрации — тренд «всё работает у тебя, ничего не уходит в облако» не сдувается.</li>
+<li>Пост «MMO за 4,99 в месяц» собрал 226 комм. — редкий случай, когда обсуждение не «поздравляю», а разбирает юнит-экономику. Хороший кейс, если вы будете монетизировать свои сервисы по подписке.</li>
+</ol>
+</article>
+<nav class="paging"><a href="2026-12-09.html">← 2026-12-09</a><span class="cur">2026-12-10</span><span class="empty">→</span></nav>
+<footer class="site"><a href="index.html">⟵ все выпуски</a></footer>
+<script>document.addEventListener('keydown', function(e){
+  if(e.target.tagName==='INPUT')return;
+  var links=document.querySelectorAll('nav.paging a[href]');
+  if(e.key==='ArrowLeft'&&links[0])location.href=links[0].href;
+  if(e.key==='ArrowRight'&&links[links.length-1])location.href=links[links.length-1].href;
+});
+</script>
+
+
+</body>
+</html>
