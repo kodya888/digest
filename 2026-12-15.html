@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#faf9f6">
+<title>Дайджест 2026-12-15</title>
+<link rel="icon" href="icon-192.png" />
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<script src="theme.js" defer></script>
+<script src="sw-register.js" defer></script>
+</head>
+<body>
+
+<header class="site">
+  <a class="home" href="index.html">⟵ все выпуски</a>
+  <button class="theme" aria-label="Сменить тему">◐</button>
+</header>
+<article>
+<p>Собран автоматически из Hacker News и Habr.
+Reddit (r/vibecoding, r/SideProject) добран отдельным браузерным сбором (Playwright, без API) — секции в конце.
+Формат: топ-8 по каждой площадке с комментариями, затем «Остальное», «Итог дня» и секции Reddit.</p>
+<h2>Hacker News</h2>
+<ol>
+<li>
+<p><strong>Skydive</strong> — 1635 / 1407 комм.
+   <em>Skydive (новый продукт OpenAI)</em>
+   https://openai.com/index/meet-skydive/
+   Обсуждение: https://news.ycombinator.com/item?id=50895017
+   Комментарий: OpenAI представила Skydive — релиз выбил и лидерство по очкам (1635), и по обсуждению (1407 комментариев — редкая плотность). Суть по реакции HN: очередной шаг OpenAI из «чата» в сторону агента, который что-то делает, а не отвечает. Для вас это фон, но фон важный: релизы OpenAI меняют, что появится у ваших провайдеров (VseGPT/RouterAI/AITunnel) через несколько месяцев, — и в какую сторону эволюционирует Claude Code и конкуренты, которыми вы пользуетесь каждый день.</p>
+</li>
+<li>
+<p><strong>GPT-6.3 Astra is a beast at video creation and 3D modeling</strong> — 868 / 404 комм.
+   <em>GPT-6.3 Astra — зверь в создании видео и 3D-моделировании</em>
+   https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
+   Обсуждение: https://news.ycombinator.com/item?id=50899404
+   Комментарий: Саймон Уиллисон (известный обозреватель LLM) с цифрами и примерами подтверждает то, что reddit-лента орёт всю неделю: Astra 6.3 реально сильна в генерации видео и 3D. Прямо ваш сюжет: ваш клип «Нам нужны детали!» стоит на Kling i2v, а 3D-ветка 3dtur — на ручном Blender. Если Astra и её клоны дойдут до рублёвых провайдеров, «видео из текста» и «GLB-модели из промта» могут удешевиться на порядок — стоит держать в голове, но не переписывать текущий пайплайн до проверки цен.</p>
+</li>
+<li>
+<p><strong>Researcher releases iOS zero-day after no response from Apple</strong> — 817 / 382 комм.
+   <em>Исследователь опубликовал zero-day в iOS после того, как Apple не ответила</em>
+   https://github.com/lostfnm/hotd0g
+   Обсуждение: https://news.ycombinator.com/item?id=50906571
+   Комментарий: Исследователь нашёл уязвимость (zero-day — дыра, для которой патча ещё нет), отдал Apple по правилам и, не дождавшись ответа, выложил код публично. Обычная история про «ответственная раскрытие», но с горячими спорами: прав ли он. Для вас мораль техническая: свои PWA и локальные сервисы всё равно ставить свежие версии — публичные эксплойты находят своих жертв за дни.</p>
+</li>
+<li>
+<p><strong>Technical Review at Oxide</strong> — 481 / 163 комм.
+   <em>Техническое ревью в Oxide (как устроена инженерная культура компании)</em>
+   https://rfd.shared.oxide.computer/rfd/0801
+   Обсуждение: https://news.ycombinator.com/item?id=50895419
+   Комментарий: Oxide (компания, делающая серверы) выложила внутренний документ — как у них устроено код-ревью: кто смотрит, что проверяется, как не превращать ревью в тормоз. Для вас интересно именно как образец «как думает взрослая инженерная команда» — то, чего нет в курсах вайбкодинга, но что отличает продукт от самоделкины (ваша «Планка качества» — маленький собственный аналог этого документа).</p>
+</li>
+<li>
+<p><strong>Principles of Loop Engineering</strong> — 420 / 274 комм.
+   <em>Принципы инженерии циклов (об агентских петлях)</em>
+   https://jonathannen.com/principles-of-loop-engineering/
+   Обсуждение: https://news.ycombinator.com/item?id=50903585
+   Комментарий: Эссе о «loop engineering» — искусстве строить цикл «агент делает → проверка → агент правит»: где цикл сходится, где крутится впустую, где агент ломает то, что уже работало. Это ровно то, чем вы занимаетесь каждый день: ваши цепочки (сборщик → дайджест → сайт → ВК) и правила проверок — маленький loop engineering. Стоит прочитать целиком: 274 комментария говорят, что тема задела всех, кто перевёл агентов с «вопрос-ответ» на «сделай сам».</p>
+</li>
+<li>
+<p><strong>Ask HN: How do I stop getting dumber</strong> — 277 / 236 комм.
+   <em>Ask HN: как перестать тупеть</em>
+   https://news.ycombinator.com/item?id=50906074
+   Обсуждение: https://news.ycombinator.com/item?id=50906074
+   Комментарий: Опросный тред: делегировал всё ИИ — и чувствую, что мозг атрофируется, что делать. 236 ответов — от «читай книги» до «у меня было то же, лечится ручной работой». Ровно ваша ситуация по механике обучения: вы учитесь, читая и разбирая код, который написал агент, а не только принимая результат. Тред подтверждает: это не паранойя, а правильная стратегия — руками разбирать, что сгенерировано.</p>
+</li>
+<li>
+<p><strong>How to get P-384 certificates from Let's Encrypt</strong> — 248 / 95 комм.
+   <em>Как получить P-384-сертификаты в Let's Encrypt</em>
+   https://sslboard.com/blog/p384-certificates-lets-encrypt.md/
+   Обсуждение: https://news.ycombinator.com/item?id=50854178
+   Комментарий: Технический разбор: Let's Encrypt (бесплатный центр сертификации, который выдаёт HTTPS-сертификаты сайтам) теперь умеет более сильные сертификаты на кривой P-384, и статья объясняет, как их получить. Узкая тема, но полезная привычка для всех, кто выкладывает сервисы в интернет: HTTPS-настройка домена — шаг, который у вас неизбежно случится, когда пойдёте продавать свои сервисы.</p>
+</li>
+<li>
+<p><strong>Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island</strong> — 132 / 46 комм.
+   <em>Мудрость — альбатрос, старейшая дикая птица мира, замечена на Гавайях</em>
+   https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4
+   Обсуждение: https://news.ycombinator.com/item?id=50870037
+   Комментарий: Небайтовая история: альбатрос Wisdom (птице порядка 75 лет, по оценкам она пережила четыре поколения своих наблюдателей) снова выведет птенца. HN любит такие паузы среди технических новостей. Отношения к вашим задачам ноль, но утренний дайджест должен иметь одну новость, которую приятно прочитать.</p>
+</li>
+</ol>
+<h3>Остальное с HN</h3>
+<ul>
+<li><strong>Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act</strong> — 124 / 60 комм. <em>Почтовая кампания Amazon против нью-йоркского закона о защите курьеров</em> — https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/ — Amazon рассылает клиентам письма с заранее заполненными формами против закона; разбор того, как гигант использует пользовательские данные для лоббизма. Фон про большие платформы.</li>
+<li><strong>Go Contributions in the LLM Era</strong> — 115 / 17 комм. <em>Контрибуции в Go в эпоху LLM</em> — https://go.dev/blog/llm-era — официальный блог Go: как менять правила принятия вкладов, когда половина патчей пишется ИИ. Язык Go открыто признал проблему и перестраивает процессы — редкая честность от большой экосистемы.</li>
+<li><strong>Polish Diacritics: How To?</strong> — 109 / 64 комм. <em>Польские диакритики: как правильно</em> — https://www.twardoch.com/download/polishhowto/index.html — подробный гайд по типографике польских букв (ą, ę, ż). Для вас перекликается с вечной болью кодировок в Windows: юникод и типографика — не косметика.</li>
+<li><strong>Spanish court has ordered Proton to comply with LaLiga's request and block sites</strong> — 104 / 66 комм. <em>Испанский суд заставил Proton блокировать сайты по требованию LaLiga</em> — https://twitter.com/ProtonVPN/status/2132843995231666445 — VPN-провайдер, известный защитой приватности, получил судебное требование блокировок; тревожный прецедент для «неотмирности» приватных сервисов.</li>
+<li><strong>ZRuby: A Ruby Implementation in Zig</strong> — 83 / 10 комм. <em>ZRuby — реализация Ruby на языке Zig</em> — https://github.com/tenderlove/zruby — автор популярных частей Ruby пробует интерпретатор на Zig (системный язык с контролем памяти) ради скорости запуска. Экзотика, полезная как иллюстрация «языки переписывают друг друга».</li>
+<li><strong>Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect</strong> — 77 / 59 комм. <em>Нападения совы под Бостоном продолжаются, хотя главного подозреваемого поймали</em> — https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html — детективная история про сову-маньяка, вторая небайтовая новость дня рядом с альбатросом.</li>
+<li><strong>ChatGPT: Chat, Work and Codex now share usage limits</strong> — 77 / 49 комм. <em>В ChatGPT чат, Work и Codex теперь делят один лимит</em> — https://help.openai.com/en/articles/6825453-chatgpt-release-notes — OpenAI объединила лимиты чата и агентов Codex: тяжёлые агентские задачи теперь съедают квоту болтовни (и наоборот). Прямо касается всех, у кого ИИ-подписки: считайте лимиты теперь вдвойне внимательнее.</li>
+</ul>
+<h2>Habr</h2>
+<ol>
+<li>
+<p><strong>ИИ ускоряет код – но ускоряет ли проект? Методика замера для заказной разработки</strong>
+   https://habr.com/ru/companies/amiga_ru/articles/1120534
+   Комментарий: Статья ровно про главный спор нашего времени: код появляется быстрее, а проект в целом — нет (ревью, баги, переделки всё съедают). Автор предлагает методику замера, «что реально ускорилось». Это в чистом виде ваш вайбкодинг-опыт: агентская выработка выше, но проверка (ваши правила «сделано», ретраи, полировка) остаётся вашей работой и не ускорилась. Для откликов на вакансии «автоматизация» — готовый тезис: «ИИ ускорил написание, но контроль качества — место, где выигрывает человек».</p>
+</li>
+<li>
+<p><strong>В Anthropic одновременно работают 43 000 ИИ-агентов</strong>
+   https://habr.com/ru/companies/bothub/articles/1120530
+   Комментарий: Пересказ заявления Anthropic: внутри компании параллельно крутятся десятки тысяч ИИ-агентов, которые помогаю писать код и делать рутины. Цифра впечатляет, но важнее тренд: агентные фермы стали штатным инструментом большой ИИ-компании. Для вас — фон про то, куда идёт Claude Code и конкуренты (собственно, вы каждый день пользуетесь продуктом той же конторы).</p>
+</li>
+<li>
+<p><strong>8 слабых мест ИИ-агента в роли руководителя проекта: разбор на реальных примерах</strong>
+   https://habr.com/ru/companies/shtab/articles/1120390
+   Комментарий: Разбор на живых примерах: что происходит, когда агенту отдают роль «руководителя проекта» — планирование, приоритеты, коммуникация с заказчиком. Восемь типовых провалов очень узнаваемы: агент переоценивает прогресс, теряет контекст между сессиями, придумывает несуществующие требования. Прямой инструмент для вас: когда будете строить свои сервисы с агентами в цикле, держите агента в узкой роли исполнителя, контроль — за человеком.</p>
+</li>
+<li>
+<p><strong>ИИ-стоматолог часть 3</strong>
+   https://habr.com/ru/articles/1120510
+   Комментарий: Продолжение известной серии: автор строит ИИ-ассистента для стоматологии (анализ снимков и планирование лечения) и описывает инженерные ловушки по пути. Для вас не предметная область, а жанр: «свой ИИ-сервис в узкой нише» — ровно формат, из которого люди делают платные продукты. Серия показывает, сколько реальной работы в этом жанре — не выходные вайбкодинга, а систематический проект.</p>
+</li>
+<li>
+<p><strong>Как я создал аддон для SOLIDWORKS с помощью ИИ</strong>
+   https://habr.com/ru/articles/1120504
+   Комментарий: История «не-программист написал расширение для инженерного CAD (SOLIDWORKS — профессиональная 3D-CAD система) с помощью ИИ». Знакомый вам жанр «не-разработчик сделал себе вещь» — тот самый, что постоянно в топе r/vibecoding. Показательна последовательность: сначала боль (ручная рутинна в CAD), потом изучение API, потом итерации с агентом.</p>
+</li>
+<li>
+<p><strong>Угадайте надпись по движению руки: ChatGPT думал над этим роликом 10 минут</strong>
+   https://habr.com/ru/articles/1120488
+   Комментарий: Занимательная механика: по траектории движения руки (видео) модель угадывает, какую надпись человек писал в воздухе. Десять минут раздумий ChatGPT — и верный ответ. Скорее фокус, чем применение, но хорошо иллюстрирует современную мультимодальность (модель видит видео, а не только текст/картинки) — она уже добралась и до ваших задач (Kling i2v работает на той же волне).</p>
+</li>
+<li>
+<p><strong>Страшные фичи ChatGPT 6.3 Astra: прослушка, кража паролей, детектор лжи</strong>
+   https://habr.com/ru/companies/speshu_ai/articles/1120482
+   Комментарий: Провокационный разбор возможностей Astra 6.3 (та самая модель, что занимает Reddit всю неделю): постоянное прослушивание, доступ к окружению, оценка достоверности речи. С частью «страшного» можно спорить (это режимы, которые пользователь включает явно), но направление верное: модели получают доступ к контексту вашей жизни. Для вас напоминание: собственные токены и API-ключи (ваш vk_token.txt — образец правильного обращения) никогда не оставлять в доступе агентам «на всякий случай».</p>
+</li>
+<li>
+<p><strong>Чат-бот на локальных моделях: свой RAG на ноутбуке</strong>
+   https://habr.com/ru/articles/1119560
+   Комментарий: Практический гайд: свой чат-бот с RAG (RAG — поиск по своим документам с подсовыванием найденного модели: «болтает с твоими заметками») целиком на локальных моделях, без интернета. Прямо в ваших интересах: вы цените локальные приложения, у вас стоит Ollama, и «личное хранилище данных» — в ваших планах сервисов. Статья — почти техзадание для такого прототипа.</p>
+</li>
+</ol>
+<h3>Остальное с Habr</h3>
+<ul>
+<li><strong>Представлен проект Dictator Liberated — открытая версия ИИ-агента Dictator от Telegram для Windows и Linux</strong> — https://habr.com/ru/articles/1120474 — опенсорс-версия агентского инструмента Telegram; интересна как иллюстрация «агенты переходят из облаков на десктоп».</li>
+<li><strong>Релиз DeepSeek-V4.1-Flash-1214: открытая модель сравнялась с GPT-6.2 Sol в агентных бенчмарках</strong> — https://habr.com/ru/companies/selectel/articles/1120424 — вторая волна истории вчерашнего релиза DeepSeek: открытая модель догоняет Sol в агентных задачах; для ваших планов замены Replicate это аргумент смотреть в сторону открытых моделей через адаптер.</li>
+<li><strong>Копирайтинг на минималках, или как объяснить ИИ, что делает кнопка</strong> — https://habr.com/ru/companies/bothub/articles/1120462 — короткая методичка про UX-тексты с ИИ; по мелочи применимо к интерфейсам ваших PWA (формулировки кнопок «Гуляю-собираю»).</li>
+</ul>
+<h2>Итог дня</h2>
+<p>Сюжет дня — <strong>агенты в работе и цена «мне помогло»</strong>: OpenAI Skydive вышибает всех из лент (1635 очков), HN одновременно спорит «как не отупеть от делегирования» и читает «Principles of Loop Engineering» — то есть индустрия сама признала: агентские циклы требуют инженерии, а мозг требует ручной работы. На Хабре тот же сюжет: Anthropic с 43 000 агентами, «8 слабых мест агента-руководителя» и методика «ускоряет ли ИИ проект» — сходятся в одном выводе: агент ускоряет написание, но не ускоряет контроль. <strong>Практическое на сегодня:</strong> 1) прочитать «Principles of Loop Engineering» и сверить свои цепочки (сборщик → дайджест → сайт → ВК) с его принципами; 2) по статье №1 Хабра — замерить на одном своём проекте, где ИИ реально ускорил, а где только перегнал работу в проверку; 3) помнить про лимиты ChatGPT/Codex, если пользуетесь у партнёров. Reddit добран отдельно браузерным сбором (Playwright, секции ниже).</p>
+<p>Сбор: Hacker News (/hot, /top) + Habr. Reddit API/RSS мертвы с осени — добран через Playwright (www.reddit.com, без логина).</p>
+<h2>r/vibecoding — топ недели (по апвоутам)</h2>
+<ol>
+<li><strong>«Попросил GPT 6.3 Astra воссоздать Bohemian Rhapsody из одного бипа»</strong> — 584 комм. (1784 апв.)
+   https://reddit.com/comments/1yjz61u</li>
+<li><strong>Misanthropic ceo ratio'd</strong> — мем про CEO-антропиков в комментариях (1361 апв.)
+   https://reddit.com/comments/1yhioum</li>
+<li><strong>«Я превратил телефон в обогреватель»</strong> — сатира о перегреве от агентов, 293 комм. (1063 апв.)
+   https://reddit.com/comments/1yiklib</li>
+<li><strong>«Дал GPT-6.3 Astra 26 часов воссоздать Титаник как исследуемый 3D-мир»</strong> — 207 комм. (912 апв.)
+   https://reddit.com/comments/1yky3nj</li>
+<li><strong>Anthropic be like</strong> — мем (765 апв.)
+   https://reddit.com/comments/1yg8iso</li>
+<li><strong>«True»</strong> — мем (708 апв.)
+   https://reddit.com/comments/1yknlnp</li>
+<li><strong>«Ok wtf did they put in this model» — один промт в GPT Astra 6.3</strong> (633 апв.)
+   https://reddit.com/comments/1yjqaza</li>
+<li><strong>«Сделал Minecraft на Rust: RAM &lt; 100 МБ и поддержка Java-плагинов»</strong> — 87 комм. (540 апв.)
+   https://reddit.com/comments/1ykr3n2</li>
+<li><strong>Лаунчер для Ford Focus 2007, завайбкоженный автором</strong> (311 апв.)
+   https://reddit.com/comments/1ygzdkg</li>
+<li><strong>«Так выглядит первый вайбкодинг, если не знать базовых понятий разработки»</strong> (246 апв.)
+    https://reddit.com/comments/1yio4do</li>
+<li><strong>Свой flight sim: Fable 5.2 + Opus 5.5 вместо физики MS Flight Sim</strong> — 103 комм. (222 апв.)
+    https://reddit.com/comments/1yhmaks</li>
+<li><strong>«Так добывают просадки биткоина»</strong> — мем (215 апв.)
+    https://reddit.com/comments/1yg9jfv</li>
+<li><strong>«Моё завайбкоженное приложение перешагнуло $1000 выручки»</strong> (209 апв.)
+    https://reddit.com/comments/1ykoe4p</li>
+<li><strong>Opus 5.5 vs Astra 6.3: один промт, «реалистичный» хамви</strong> — 65 комм. (173 апв.)
+    https://reddit.com/comments/1yj4nhn</li>
+<li><strong>Локальное десктоп-приложение расчищает 37 000 писем (15 лет Gmail) до Inbox Zero</strong> — опенсорс, 96 комм. (165 апв.)
+    https://reddit.com/comments/1yj1niw</li>
+<li><strong>«Спросил GPT 6.3 Astra, как Канье сделал Stronger — она построила целую 3D-студию в Blender»</strong> (156 апв.)
+    https://reddit.com/comments/1ylg4tk</li>
+<li><strong>Игра, в которую Twitch-чат играет 24/7</strong> (156 апв.)
+    https://reddit.com/comments/1yhm9vq</li>
+<li><strong>«Собираю канонический список приложений против СДВГ»</strong> (152 апв.)
+    https://reddit.com/comments/1ygsdq7</li>
+<li><strong>«Научил жену пользоваться Claude — она завайбкодила сим магазина таро»</strong> (148 апв.)
+    https://reddit.com/comments/1yhrmxx</li>
+<li><strong>Живые обои для десктопа</strong> (143 апв.)
+    https://reddit.com/comments/1ygi6g3</li>
+<li><strong>Трекер недельных лимитов ИИ</strong> — «для контроля своей недельной нагрузки» (142 апв.)
+    https://reddit.com/comments/1ygi52p</li>
+<li><strong>«What the f</strong><em> is an agent, exactly?»</em>* — спор о том, что такое «агент», 149 комм. (135 апв.)
+    https://reddit.com/comments/1yjw9t9</li>
+<li><strong>«Завайбкодил способ собрать из независимых устройств один 3D-экран»</strong> (95 апв.)
+    https://reddit.com/comments/1yjfxht</li>
+<li><strong>Mech battle</strong> — меха-битва (79 апв.)
+    https://reddit.com/comments/1yhe9uw</li>
+<li><strong>«Запустил Fable 5.2 на MAX effort на 23 часа»</strong> — 54 комм. (70 апв.)
+    https://reddit.com/comments/1yjvb3a</li>
+<li><strong>«Воссоздаю Изенгард из LOTR с 250 000 урук-хай»</strong> (66 апв.)
+    https://reddit.com/comments/1ykxof6</li>
+<li><strong>«Экспериментировал с математической реконструкцией звука — получился полностью локальный движок голоса, клонирующий и проектирующий голоса в реальном времени»</strong> (55 апв.)
+    https://reddit.com/comments/1ylibts</li>
+</ol>
+<h2>r/vibecoding — свежее за сегодня (hot-лента)</h2>
+<ul>
+<li><strong>«Спросил GPT 6.3 Astra, как Канье сделал Stronger — она построила 3D-студию в Blender»</strong> (156 апв., 56 комм., 15.12)
+  https://reddit.com/comments/1ylg4tk</li>
+<li><strong>«Полностью локальный движок голоса: клонирование, смешивание и проектирование голосов в реальном времени»</strong> (55 апв., 15.12)
+  https://reddit.com/comments/1ylibts</li>
+<li>Из вечера 14.12 и ночи: <strong>«Титаник за 26 часов работы Astra»</strong> (912 апв., 207 комм.) — главная новость вчерашнего вечера; <strong>Minecraft на Rust</strong> (540 апв.); <strong>«перешагнул $1000 выручки»</strong> (209 апв.).</li>
+<li>Свежих запусков в горячей ленте немного — топ недели по-прежнему держит выдачу.</li>
+</ul>
+<h2>Наблюдения по r/vibecoding</h2>
+<ol>
+<li>Тема недели подтверждается второй замер: <strong>GPT Astra 6.3</strong> — «Titanic за 26 часов» (912 апв.) ворвался в топ-5 недели, и два поста непосредственно за сегодня тоже про Astra (Blender-студия, голосовой движок). Сабреддит живёт в режиме «показывай, что она сделала».</li>
+<li>Прикладной жанр «не-разработчик сделал себе вещь» дополнился: <strong>Minecraft на Rust</strong> (&lt;100 МБ RAM) и <strong>«$1000 выручки»</strong> — второй пост о реальных деньгах за неделю (после «$415 за месяц» в SideProject): истории про заработок стали регулярными.</li>
+<li>Спор <strong>«что такое агент»</strong> (149 комм.) пересёкся с Хабром дня («8 слабых мест агента-руководителя») — индустрия одновременно наращивает агентные фермы (43 000 у Anthropic) и не может договориться, что такое агент; дефиниции по-прежнему нет.</li>
+</ol>
+<h2>r/SideProject — топ недели (по апвоутам)</h2>
+<ol>
+<li><strong>Крошечный 3D-движок, написанный под iOS-приложение</strong> — 183 комм. (1392 апв.)
+   https://reddit.com/comments/1ygwj9b</li>
+<li><strong>«Превратил рабочий стол Windows в аквариум, где прожорливые приложения становятся китами»</strong> (1199 апв.)
+   https://reddit.com/comments/1yguyh1</li>
+<li><strong>Визуальный браузер вместо вкладок</strong> — 215 комм. (937 апв.)
+   https://reddit.com/comments/1yi8sag</li>
+<li><strong>«4 фото с телефона → 3D-модель тела»</strong> — для трекинга прогресса, 121 комм. (510 апв.)
+   https://reddit.com/comments/1yis04m</li>
+<li><strong>«9 месяцев строил экосистему Apple для всех ОС: пять нативных приложений»</strong> — 105 комм. (275 апв.)
+   https://reddit.com/comments/1ykn388</li>
+<li><strong>Приложение, меряющее высоту волн в море! Кому это надо?</strong> (183 апв.)
+   https://reddit.com/comments/1yi7gal</li>
+<li><strong>«Есть 20 незаконченных сайд-проектов, а хочется начать новый»</strong> — 143 комм. (167 апв.)
+   https://reddit.com/comments/1yjt33g</li>
+<li><strong>«Месяц платных подписок — заработал $415»</strong> — честная цифра, 100 комм. (154 апв.)
+   https://reddit.com/comments/1yi9aue</li>
+<li><strong>Metatron PDF — бесплатный PDF-редактор на Rust, целиком в браузере</strong> — без выгрузок на сторонние серверы (139 апв.)
+   https://reddit.com/comments/1ygvlwe</li>
+<li><strong>Прибрежная песочница (та самая, что и в vibecoding)</strong> — приливы, штормы и реки reshape постройки (132 апв.)
+    https://reddit.com/comments/1yiix6y</li>
+<li><strong>«Наш партизанский маркетинг сработал!»</strong> (127 апв.)
+    https://reddit.com/comments/1yhq7g6</li>
+<li><strong>Cromaleta — раскраска жёлтых папок Windows 11, бесплатна и целиком офлайн</strong> (123 апв.)
+    https://reddit.com/comments/1ylh6zl</li>
+<li><strong>Сайт: распаковывай, собирай и управляй LEGO в браузере</strong> (104 апв.)
+    https://reddit.com/comments/1yl5wbr</li>
+<li><strong>Qwen4 Phone — Qwen4-35B-A3B офлайн на OnePlus Nord 2020 года, 12 ток/с</strong> (86 апв.)
+    https://reddit.com/comments/1ykhaqv</li>
+<li><strong>1000+ бесплатных красивых SVG-шаблонов диаграмм</strong> (86 апв.)
+    https://reddit.com/comments/1yj1j5y</li>
+<li><strong>«Опоздал на 12 лет к партии 2048, но вот 2048³»</strong> — кубический 2048 (83 апв.)
+    https://reddit.com/comments/1ygs8ro</li>
+<li><strong>AirPods предупреждают о сутулости в момент, когда она начинается</strong> (74 апв.)
+    https://reddit.com/comments/1yjzqls</li>
+<li><strong>«Строю базу знаний, которая организует себя сама»</strong> (64 апв.)
+    https://reddit.com/comments/1yjvd91</li>
+<li><strong>«Открытый инструмент, выжигающий голограммы на обычных DVD-R»</strong> (62 апв.)
+    https://reddit.com/comments/1yljk48</li>
+<li><strong>«Саб мёртв и полон спама и уставших людей — какая альтернатива?»</strong> — 67 комм. (61 апв.)
+    https://reddit.com/comments/1yjqk3g</li>
+<li><strong>Запущено сегодня: ParkScout — карта парковочных знаков Австралии (iOS+Android)</strong> — соло с 2022, 47 комм. (61 апв.)
+    https://reddit.com/comments/1yjgzlw</li>
+<li><strong>Бесплатный офлайн-альтернативный Spotlight: поиск внутри видео, аудио, фото и документов</strong> — на EmbeddingGemma 2 (61 апв.)
+    https://reddit.com/comments/1yjegkt</li>
+<li><strong>Аудио-приложение: реальные звуки среды — «засыпать у океана», «сидеть в летнем кафе»</strong> (61 апв.)
+    https://reddit.com/comments/1yj4ag7</li>
+<li><strong>Сайт: рисуешь букву по памяти — он находит шрифт Google Fonts</strong> (61 апв.)
+    https://reddit.com/comments/1yhdbz3</li>
+<li><strong>«На групповых поездках я всегда был „организатором“ — сделал приложение, чтобы перестать быть секретарём компании»</strong> (50 апв.)
+    https://reddit.com/comments/1ygkxcl</li>
+<li><strong>«Ненавидел сабмитить свои стартапы в каталоги — сделал из этого бизнес, 1600+ основателей»</strong> (48 апв.)
+    https://reddit.com/comments/1yhjbdm</li>
+<li><strong>Хаундс против зайца — игра на Rive</strong> (46 апв.)
+    https://reddit.com/comments/1yigv4l</li>
+</ol>
+<h2>r/SideProject — свежее за сегодня (hot-лента)</h2>
+<ul>
+<li><strong>Cromaleta — раскраска жёлтых папок Windows 11, офлайн</strong> (123 апв., 40 комм., 15.12)
+  https://reddit.com/comments/1ylh6zl</li>
+<li><strong>«LEGO в браузере: распаковка, сборка, управление наборами»</strong> (104 апв., 15.12)
+  https://reddit.com/comments/1yl5wbr</li>
+<li><strong>«Голограммы на обычных DVD-R — открытый инструмент»</strong> (62 апв., 15.12)
+  https://reddit.com/comments/1yljk48</li>
+<li>Из вечера 14.12: <strong>«Экосистема Apple: пять нативных приложений за 9 месяцев»</strong> (275 апв., 105 комм.) и <strong>Qwen4-35B офлайн на старом OnePlus</strong> (86 апв.).</li>
+<li>Сегодня в горячей ленте сразу три свежих запуска — сабреддит оживился по сравнению с предыдущими днями.</li>
+</ul>
+<h2>Наблюдения по r/SideProject</h2>
+<ol>
+<li>Новое за сегодня — три запуска сразу: <strong>Cromaleta</strong> (офлайн-утилита против «одинаковых жёлтых папок»), <strong>LEGO в браузере</strong> (3D-сборка наборов) и <strong>DVD-голограммы</strong>. Отрадный сдвиг: несколько дней подряд сабреддит жаловался на пустоту и спам, а сегодня в hot три живых проекта.</li>
+<li>Ближе к вашему стеку: <strong>LEGO в браузере</strong> и <strong>Cromaleta</strong> — оба про «офлайн, локальный, без выгрузок на чужие серверы»; это ровно позиционирование, которое вы выбрали для своих будущих сервисов, и снова подтверждение, что локальность сама по себе продаёт проект.</li>
+<li>Жанр «боль → продукт» опять в топе: экосистема Apple (9 месяцев работы), «секретарь компании» (приложение для организаторов поездок), 3D-движок под своё iOS-приложение — все три из личной боли, и все три без «сначала аудитория, потом продукт».</li>
+</ol>
+</article>
+<nav class="paging"><a href="2026-12-14.html">← 2026-12-14</a><span class="cur">2026-12-15</span><span class="empty">→</span></nav>
+<footer class="site"><a href="index.html">⟵ все выпуски</a></footer>
+<script>document.addEventListener('keydown', function(e){
+  if(e.target.tagName==='INPUT')return;
+  var links=document.querySelectorAll('nav.paging a[href]');
+  if(e.key==='ArrowLeft'&&links[0])location.href=links[0].href;
+  if(e.key==='ArrowRight'&&links[links.length-1])location.href=links[links.length-1].href;
+});
+</script>
+
+
+</body>
+</html>
