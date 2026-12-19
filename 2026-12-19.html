@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#faf9f6">
+<title>Дайджест 2026-12-19</title>
+<link rel="icon" href="icon-192.png" />
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<script src="theme.js" defer></script>
+<script src="sw-register.js" defer></script>
+</head>
+<body>
+
+<header class="site">
+  <a class="home" href="index.html">⟵ все выпуски</a>
+  <button class="theme" aria-label="Сменить тему">◐</button>
+</header>
+<article>
+<p>Собран автоматически из Hacker News и Habr.
+Reddit (r/vibecoding, r/SideProject) добран отдельным браузерным сбором (Playwright, без API) — секции в конце.
+Формат: топ-8 по каждой площадке с комментариями, затем «Остальное», «Итог дня» и секции Reddit.</p>
+<h2>Hacker News</h2>
+<ol>
+<li>
+<p><strong>Anna's Archive Torrent Swarm Triage</strong> — 1121 / 307 комм.
+   <em>«Разбор торент-роев Anna's Archive»</em>
+   https://project-elyx.github.io/ATor/
+   Обсуждение: https://news.ycombinator.com/item?id=50955002
+   Комментарий: Продолжение вчерашнего сюжета «конец Anna's Archive» (17.12 — №1 дня с 3149 очков): теперь проект выложил страницу о торент-роях (рой — способ раздачи файлов через множество участников одновременно) и разбор ситуации. Теневое книгохранилище не исчезает молча — оно рассказывает, что с ним делают. Пока выглядит как «книги уцелели в роях, судьба сайта под вопросом»; детали в обсуждении, в котором уже 307 комментариев.</p>
+</li>
+<li>
+<p><strong>Gemini Helium</strong> — 684 / 561 комм.
+   <em>«Gemini Helium — новая модель Google»</em>
+   https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+   Обсуждение: https://news.ycombinator.com/item?id=50953587
+   Комментарий: Google выкатил очередную модель линейки Gemini (Helium, «гелий» — новое «химическое» имя). 561 комментарий — вторая по горячности дискуссия дня: сообщество делило обсуждение с постом Anthropic про safeguards (№5) — в немом виде у Google релиз модели, у Anthropic релиз «как мы ограничиваем ИИ», и оба о том, куда катится гонка моделей.</p>
+</li>
+<li>
+<p><strong>Anthropic's Rattle Language</strong> — 651 / 381 комм.
+   <em>«Язык Rattle от Anthropic»</em>
+   https://github.com/anthropics/rattle
+   Обсуждение: https://news.ycombinator.com/item?id=50953345
+   Комментарий: Anthropic выложила на GitHub собственный язык программирования Rattle — с прицелом на верификацию (математические доказательства того, что код делает ровно то, что заявлено). Редкий жанр: компания по ИИ пишет язык, где формальная проверка вшита в основу. Пара дня — пост №6: три бага уже нашли в «верифицированном парсере» Rattle. Тема «доверять проверке, а не уверениям» прямо ваша.</p>
+</li>
+<li>
+<p><strong>Muse Glimmer 1.5</strong> — 519 / 163 комм.
+   <em>«Muse Glimmer 1.5 — модель Meta»</em>
+   https://dev.meta.ai/models/muse-glimmer
+   Обсуждение: https://news.ycombinator.com/item?id=50957517
+   Комментарий: Meta выкатила очередную версию своей модели Muse (Glimmer 1.5). Третий модельный релиз за день: Google Helium (№2), Meta Muse Glimmer, OpenAI GPT-Live-1.2 (№7). Один день — три больших обновления от трёх больших компаний: плотность гонки моделей достигла «по релизу в день на каждого».</p>
+</li>
+<li>
+<p><strong>Expanding our safeguards on AI research</strong> — 508 / 525 комм.
+   <em>«Anthropic расширяет меры защиты вокруг ИИ-исследований»</em>
+   https://www.anthropic.com/news/expanding-safeguards-ai-research
+   Обсуждение: https://news.ycombinator.com/item?id=50960304
+   Комментарий: Anthropic официально описала расширение своих safeguards (защитных барьеров: правила, кому и что даёт модель, фильтры опасных запросов) — и получила третью по горячности дискуссию дня (525 комм.). Половина комментариев — спор «это осмотрительность или контроль над исследованиями». Полезный фон для вайбкодера: границы применения моделей в ближайшее время будут менять доступность инструментов чаще, чем сами модели.</p>
+</li>
+<li>
+<p><strong>Three bugs in Anthropic's verified Rattle parser</strong> — 460 / 112 комм.
+   <em>«Три бага в верифицированном парсере Rattle от Anthropic»</em>
+   https://modulovalue.com/blog/bugs-in-a-verified-parser/
+   Обсуждение: https://news.ycombinator.com/item?id=50958822
+   Комментарий: Прямой разбор: в парсерах (процедурах разбора текста в структуру) Rattle (№3), существующих с математическим доказательством правильности, всё равно нашли три бага. Классика формальных методов: доказана верность «математики», а не «реального кода». Никогда не изнашивается мораль для вашей работы: тест на реальном входе не заменяется никаким «доказанным качеством» — ни генеративного кода, ни библиотек с красивыми обёртками.</p>
+</li>
+<li>
+<p><strong>GPT‑Live‑1.2 with full-duplex video</strong> — 439 / 199 комм.
+   <em>«GPT-Live-1.2 с полноценным дуплексным видео»</em>
+   https://openai.com/index/introducing-gpt-live-1-2/
+   Обсуждение: https://news.ycombinator.com/item?id=50953208
+   Комментарий: OpenAI обновила голосового агента до Live 1.2 и добавила full-duplex video (дуплекс — режим, где модель одновременно и слушает, и говорит, тут ещё и камера в реальном времени). Замечаете ритм: три компании, три релиза в день (№2, №4, №7). Для вас практично одно: голос/видео-агенты перестают быть демо и превращаются в «обычный интерфейс» — как раньше чат.</p>
+</li>
+<li>
+<p><strong>GTA VI Now Playable at 30 FPS on Linux</strong> — 387 / 362 комм.
+   <em>«GTA VI теперь играбельна в 30 FPS на Linux»</em>
+   https://portwatch-vi.xyz/
+   Обсуждение: https://news.ycombinator.com/item?id=50957790
+   Комментарий: Сообщество портеров (люди, которые сами переносят консольные игры на ПК) докрутило GTA VI до 30 кадров/сек на Linux — без издателя, силами reverse-engineering (обратная инженерия). 362 комментария — в основном про легальность и про качество порта. Сюжет «сообщество сделало то, что корпорация не делала» — вечный на HN; для вас — ещё одно напоминание, что «официальной поддержки» в мире больше не главный фактор.</p>
+</li>
+</ol>
+<h3>Остальное с HN</h3>
+<ul>
+<li><strong>New versions of CockroachDB are going to be closed source</strong> — 346 / 210 комм. <em>Новые версии CockroachDB станут закрытыми по коду</em> — https://www.cockroachlabs.com/blog/source-code-protection/ — СУБД (система управления базами данных) уводит новые версии в проприетарный режим; вечно живой жанр «опенсорс-компания устала от клонов» и снова обострился.</li>
+<li><strong>Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)</strong> — 296 / 92 комм. <em>107,9 токенов/сек на одной RTX 3090 с Mistral 5 Nano (95B)</em> — https://github.com/V3sr/chonk.cpp — автор запустил 95-миллиардную модель на одной обычной потребительской видеокарте с такой скоростью. Маячок «локальные модели уже почти во всём заменяют облако» — тема близка вашим локальным приложениям.</li>
+<li><strong>Swarmholler: Search Anna's Archive and other catalogs offline</strong> — 290 / 21 комм. <em>Swarmholler — поиск по Anna's Archive и другим каталогам офлайн</em> — https://github.com/emberian/swarmholler — инструмент для поиска по теневым каталогам книг, который работает без постоянного интернета; идейный «локальный клиент» к сюжету №1.</li>
+<li><strong>The Future of Libjpeg-Turbo</strong> — 289 / 127 комм. <em>Будущее Libjpeg-Turbo</em> — https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959 — спор о судьбе одного из самых старых и главных кодеков JPEG в мире; обсуждение про «кто подхватит поддержу», когда мейнтейнеры устают.</li>
+<li><strong>Bongo Cat</strong> — 279 / 46 комм. <em>«Бонго-кот» — браузерная игрушка с котом и бонго</em> — https://bongo.cat/ — старый мем переехал и стал «Show HN»-хитом: кот, который бьёт в бонго, когда ты играешь на клавиатуре. Лёгкая развёртка дня, и напоминание: простая одна идея за вечер собирает сотни апвоутов.</li>
+<li><strong>Redis confirms GitHub breach: Hijacked accounts hit signing key</strong> — 265 / 101 комм. <em>Redis подтверждает взлом GitHub: угнанные аккаунты добрались до ключа подписи</em> — https://knoxcall.com/blog/article/redis-github-breach-package-signing-key — продолжение истории Redis: выяснилось, что через угнанные аккаунты достали ключ подписи пакетов (подпись — способ «доказать, что пакет выдало лицо/компания»). Тема цепочки компромиссов — уже не «утёкли данные», а «утёк ключ доверия».</li>
+<li><strong>“Reject all” didn’t stop tracking on popular websites</strong> — 247 / 120 комм. <em>Кнопка «отклонить все» не остановила трекинг на популярных сайтах, хотя клик сработал</em> — https://opendingo.com/research/2026-11-popular-websites — исследование: часть cookie-баннеров показывает красивую галочку «отказано», но продолжает следить. Знакомая тема (iOS-камера 17.12 — №7): «нажал запрет» и «запрещено» — разные вещи.</li>
+</ul>
+<h2>Habr</h2>
+<ol>
+<li>
+<p><strong>Google может объединить технологии Intel и TSMC в будущих ИИ-ускорителях TPU v10</strong>
+   https://habr.com/ru/companies/selectel/articles/1121746
+   Комментарий: Google рассматривает сборку будущих TPU (ИИ-ускорителей — чипов, заточенных под обучение и прогон моделей) в связке из чипов Intel и TSMC (фабрик, которые печатают чипы). Новость уровня «гонка за железом вышла на фабрики»: чем больше спрос на ИИ-ускорители, тем важнее доступ к производственным мощностям, а не только к архитектуре.</p>
+</li>
+<li>
+<p><strong>Как Gemini Titanium изменит рынок информационной безопасности</strong>
+   https://habr.com/ru/companies/selectel/articles/1122002
+   Комментарий: Разбор влияния «титановой» версии Gemini на рынок ИБ: модели такого класса перестают быть чисто помощниками и становятся как атакующим, так и защитным инструментом. Полезен как «карта сюжета»: когда новая модель выходит на рынок, у неё всегда две аудитории — те, кто защищает, и те, кто ломает.</p>
+</li>
+<li>
+<p><strong>Проверка ИИ на единого субъекта</strong>
+   https://habr.com/ru/articles/1122286
+   Комментарий: Статья про то, как «проверять» ИИ, если под капотом может быть не одна модель, а связка (единый субъект — вопрос о том, кто отвечает, когда внутри несколько компонентов). Референс дня к вайбкодингу: у вас в цепочке тоже «агент + модель + правила + ретраи», а отвечает формально один человек с терминалом.</p>
+</li>
+<li>
+<p><strong>Что может локальный Qwen4 35B Oblitirated</strong>
+   https://habr.com/ru/articles/1122040
+   Комментарий: Автор прогоняет локальную модель Qwen4 35B (обрезанную/упрощённую версию для запуска у себя) — и описывает, где она хороша и где проседает. Прямой собрат поста HN №6 (107 ток/с на RTX 3090) и SideProject-новости про Qwen4 Phone: локальные модели уже в «домашнем» сегменте, а не только в дата-центрах.</p>
+</li>
+<li>
+<p><strong>Обучаем с нуля русскоязычную T2I модель генерации изображений 0.4B (Sana-DiT + DC-AE) без предобученных весов — Часть 1</strong>
+   https://habr.com/ru/articles/1121674
+   Комментарий: Подробный разбор обучения с нуля русскоязычной модели, генерирующей картинки (T2I — text-to-image), без стартовых весов. Ценная деталь для портфолио-подхода: автор выкладывает метод (как учили), не только результат. Если однажды захочется свою картинок-генерацию под проект — есть готовый маршрут.</p>
+</li>
+</ol>
+<h2>Итог дня</h2>
+<p>Сюжет дня — <strong>три модельных релиза за один день и два «антитезы» от Anthropic</strong>: Google Helium (№2), Meta Muse Glimmer 1.5 (№4) и OpenAI GPT-Live-1.2 с видео (№7) вышли почти одновременно — плотность гонки моделей достигла «по релизу в день на каждую компанию». На этом фоне Anthropic выложила язык Rattle с вшитой верификацией (№3) и сразу получила пару из поста с тремя найденными багами (№6) — качевая тема «доказательства не заменяют тестов». Продолжается история Anna's Archive (№1): после «конца» проекта 17.12 — страница с разбором торент-роёв и офлайн-инструмент Swarmholler для поиска по архиву. <strong>Практическое на сегодня:</strong> 1) глянуть Rattle на GitHub (№3) — вишенка для знакомства с идеей «код с проверкой без уверений»; 2) Show HN-пост про 107 ток/с на RTX 3090 (Остальное) — ориентир по скорости локальных моделей; 3) исследовательский пост «Reject all» (Остальное) — свежий и честный материал о том, что cookie-баннеры врут. Reddit добран отдельно браузерным сбором (Playwright, секции ниже).</p>
+<p>Сбор: Hacker News (/hot, /top) + Habr. Reddit API/RSS мертвы с осени — добран через Playwright (www.reddit.com, без логина). У r/vibecoding страница «топ недели» закрыта антибот-челленджем «Prove your humanity» (2 захода подряд), после скролла hot-лента отдала 28 постов — топ по апвоутам собран из hot-ленты.</p>
+<h2>r/vibecoding — топ по апвоутам (hot-лента, 28 постов)</h2>
+<ol>
+<li><strong>«ИИ готовит мой мозг»</strong> — мем про перегруз информацией (4418 апв.)
+   https://reddit.com/comments/1ycsvmk</li>
+<li><strong>«Согласен?»</strong> — мем про разработку с ИИ (3986 апв.)
+   https://reddit.com/comments/1yf09sv</li>
+<li><strong>«Снова вернулся в Antigravity»</strong> — опыт смены ИИ-редактора (3740 апв.)
+   https://reddit.com/comments/1ybwppb</li>
+<li><strong>«Планы на праздник»</strong> — мем (3129 апв.)
+   https://reddit.com/comments/1y4isa5</li>
+<li><strong>«Жду кислорода»</strong> — мем (2981 апв.)
+   https://reddit.com/comments/1y53n4f</li>
+<li><strong>«Попросил GPT 6.3 Astra воссоздать Bohemian Rhapsody из одного бипа»</strong> — 672 комм. (2888 апв.)
+   https://reddit.com/comments/1yjz61u</li>
+<li><strong>«Думал, всё, приехали»</strong> — мем (2646 апв., 18.12)
+   https://reddit.com/comments/1ynobyl</li>
+<li><strong>«Дал GPT-6.3 Astra 26 часов воссоздать Титаник как исследуемый 3D-мир»</strong> — 238 комм. (1221 апв.)
+   https://reddit.com/comments/1yky3nj</li>
+<li><strong>«Сделал Minecraft на Rust: RAM &lt; 100 МБ и поддержка Java-плагинов»</strong> — 118 комм. (1155 апв.)
+   https://reddit.com/comments/1ykr3n2</li>
+<li><strong>«Ok wtf did they put in this model» — один промт в GPT Astra 6.3</strong> (967 апв.)
+    https://reddit.com/comments/1yjqaza</li>
+<li><strong>«True»</strong> — мем (841 апв.)
+    https://reddit.com/comments/1yknlnp</li>
+<li><strong>«Спросил GPT 6.3 Astra, как Канье сделал Stronger — она построила целую 3D-студию в Blender»</strong> — 139 комм. (624 апв.)
+    https://reddit.com/comments/1ylg4tk</li>
+<li><strong>«Astra безумно хороша в Blender-видео (включи звук)»</strong> (80 апв., 18.12)
+    https://reddit.com/comments/1ynou9i</li>
+<li><strong>«Сделал Minecraft-мод для генерации бесконечных замков с кубическими чанками»</strong> — 10 комм. (50 апв., 19.12)
+    https://reddit.com/comments/1yod45h</li>
+<li><strong>«Завайбкодил физическую лабораторию с 900 мышеловками и 1801 шариком для пинг-понга»</strong> (31 апв., 18.12)
+    https://reddit.com/comments/1ynudr9</li>
+<li><strong>«Однофайловые HTML-демки делают агентов по коду заметно умнее, чем они есть»</strong> — 23 комм. (20 апв., 18.12)
+    https://reddit.com/comments/1yo5yq1</li>
+<li><strong>«Я больше не буду строить ИИ-воркфлоу для других (и честно понимаю, почему)»</strong> — 24 комм. (14 апв., 19.12)
+    https://reddit.com/comments/1yobwsm</li>
+<li><strong>«Браузерная игра, написанная с Claude»</strong> (12 апв., 19.12)
+    https://reddit.com/comments/1yof4qr</li>
+<li><strong>«Сделал клон MPC-сэмпло­ра на Rust и использовал Blender для демо»</strong> (10 апв., 18.12)
+    https://reddit.com/comments/1yo9dh0</li>
+<li><strong>«Работаем вместе над дурацкими проектами»</strong> (7 апв., 19.12)
+    https://reddit.com/comments/1yoewkr</li>
+</ol>
+<h2>r/vibecoding — свежее за сегодня (hot-лента)</h2>
+<ul>
+<li><strong>«Сделал Minecraft-мод для генерации бесконечных замков»</strong> — 50 апв., 10 комм. (19.12)
+  https://reddit.com/comments/1yod45h</li>
+<li><strong>«Я больше не буду строить ИИ-воркфлоу для других»</strong> — 14 апв., 24 комм. (19.12)
+  https://reddit.com/comments/1yobwsm</li>
+<li><strong>«Браузерная игра, написанная с Claude»</strong> — 12 апв., 2 комм. (19.12)
+  https://reddit.com/comments/1yof4qr</li>
+<li><strong>«Не-разработчики, с чем у вас проблемы при вайбкодинге?»</strong> — 5 апв., 31 комм. (19.12) — вопрос-тред дня
+  https://reddit.com/comments/1yoglpv</li>
+<li><strong>«ИИ смоделировал Honda Integra Type R за 2 часа»</strong> — 6 апв., 4 комм. (19.12)
+  https://reddit.com/comments/1yod4o5</li>
+<li><strong>«Ре­тайм Earth 3D на 3D-дисплее»</strong> — 3 апв., 2 комм. (19.12)
+  https://reddit.com/comments/1yob5pt</li>
+<li>За вчерашнее (18.12) в hot-ленте ещё видны: «Astra в видео Blender» (80 апв.), «физическая лаборатория на мышеловках» (31 апв.), «однофайловые HTML-демки» (20 апв., 23 комм.).</li>
+</ul>
+<h2>Наблюдения по r/vibecoding</h2>
+<ol>
+<li><strong>Astra-тема жива, но остывает медленно</strong>: Bohemian Rhapsody 2888 апв. (вчера 2168, позавчера 1784 — рост продолжается четвёртые сутки), «Титаник за 26 часов» 1221, «Blender-студия Kanye» 624. Однако постов 18–19.12 в «полнометражных» трюках уже нет — новый приток теперь мелкие запуски.</li>
+<li><strong>Свежая волна — «сам сделай без агента-гиганта»</strong>: посты за 18–19.12 — Minecraft-мод, браузерная игра на Claude, клон MPC на Rust, 3D Earth, Honda Integra за 2 часа. Жанр сместился с «попросил ИИ 26 часов» на «собрал за вечер с подсказкой» — ровно то, что вам знакомо по своим PWA-пакам.</li>
+<li><strong>Флеш-записи о разочаровании</strong> на подъёме: «Я больше не буду строить ИИ-воркфлоу для других» (24 комм. при 14 апвоутах) и «Однофайловые HTML-демки делают агентов умнее, чем они есть» (23 комм.). Оба поста про предел вайбкодинга как индустрии-хайпа — вторая дискуссия такого рода за сутки.</li>
+</ol>
+<h2>r/SideProject — топ недели (по апвоутам)</h2>
+<ol>
+<li><strong>Визуальный браузер вместо вкладок / «крошечное устройство захватывает любой Windows-ПК за 10 секунд и передаёт управление ИИ (включая Skydive от OpenAI)»</strong> — 139 комм. (1105 апв., 16.12)
+   https://reddit.com/comments/1ymdqzw</li>
+<li><strong>Cromaleta — раскраска жёлтых папок Windows 11, бесплатно и целиком офлайн</strong> — 125 комм. (542 апв.)
+   https://reddit.com/comments/1ylh6zl</li>
+<li><strong>«Сделал RegEx101 как сайд-проект более 10 лет назад — как-то так он стал главным инструментом по регуляркам для миллионов»</strong> — 90 комм. (513 апв., 17.12)
+   https://reddit.com/comments/1yn4wn5</li>
+<li><strong>«Открытый инструмент, выжигающий голограммы на обычных DVD-R»</strong> — 58 комм. (429 апв.)
+   https://reddit.com/comments/1yljk48</li>
+<li><strong>«9 месяцев строил экосистему Apple для всех ОС: пять нативных приложений»</strong> — 150 комм. (406 апв.)
+   https://reddit.com/comments/1ykn388</li>
+<li><strong>«1,5 года конвертер изображений в SVG, который переваривает градиенты и улучшает качество через ИИ»</strong> — 81 комм. (185 апв.)
+   https://reddit.com/comments/1ylud26</li>
+<li><strong>«Есть 20 незаконченных сайд-проектов, но хочется начать новый»</strong> — 156 комм. (181 апв.)
+   https://reddit.com/comments/1yjt33g</li>
+<li><strong>«Полировал приложение 4 года. Потом случился ИИ — и теперь каждый выкатывает такое за выходные»</strong> — 200 комм. (171 апв.)
+   https://reddit.com/comments/1ymft4n</li>
+<li><strong>«Сайт: распаковывай, собирай и управляй LEGO в браузере»</strong> — 34 комм. (159 апв.)
+   https://reddit.com/comments/1yl5wbr</li>
+<li><strong>Бесплатный опенсорс «телефон/планшет как второй монитор» на Windows и Linux</strong> — 54 комм. (157 апв.)
+    https://reddit.com/comments/1ymkmla</li>
+<li><strong>1000+ бесплатных красивых SVG-шаблонов диаграмм</strong> (107 апв.)
+    https://reddit.com/comments/1yj1j5y</li>
+<li><strong>Qwen4 Phone — Qwen4-35B-A3B офлайн на OnePlus Nord 2020 года, 12 ток/с</strong> (101 апв.)
+    https://reddit.com/comments/1ykhaqv</li>
+<li><strong>«Буду первым пользователем твоего сайд-проекта»</strong> — рекорд по комментариям 334 комм. (94 апв.)
+    https://reddit.com/comments/1ym8wip</li>
+<li><strong>«Мой прототип звука двигателя за уикенд разросся. Вот v1 и спустя 100 обновлений»</strong> — 37 комм. (87 апв., 17.12)
+    https://reddit.com/comments/1yn2rh5</li>
+<li><strong>Синтезатор, на котором играешь, рисуя струны в воздухе</strong> — 45 комм. (86 апв.)
+    https://reddit.com/comments/1ym2qd7</li>
+<li><strong>AirPods предупреждают о сутулости в момент, когда она начинается</strong> (84 апв.)
+    https://reddit.com/comments/1yjzqls</li>
+<li><strong>PisteRadar — 3D-карта 476 горнолыжных курортов прямо в браузере</strong> — 29 комм. (83 апв., 18.12)
+    https://reddit.com/comments/1yo0cb9</li>
+<li><strong>«Строю базу знаний, которая организует себя сама»</strong> (75 апв.)
+    https://reddit.com/comments/1yjvd91</li>
+<li><strong>«Надеюсь, тренд „I built...“ скоро умрёт»</strong> — 70 комм. (73 апв., 18.12)
+    https://reddit.com/comments/1yo09tv</li>
+<li><strong>ParkScout — карта парковочных знаков Австралии (iOS+Android), соло с 2022</strong> — 47 комм. (69 апв.)
+    https://reddit.com/comments/1yjgzlw</li>
+<li><strong>Бесплатный офлайн-альтернативный Spotlight: поиск внутри видео, аудио, фото, документов</strong> — на EmbeddingGemma 2 (65 апв.)
+    https://reddit.com/comments/1yjegkt</li>
+<li><strong>«Саб мёртв и полон спама — какая альтернатива?»</strong> — 68 комм. (62 апв.)
+    https://reddit.com/comments/1yjqk3g</li>
+<li><strong>Аудио-приложение: реальные звуки среды — «засыпать у океана», «сидеть в летнем кафе»</strong> (62 апв.)
+    https://reddit.com/comments/1yj4ag7</li>
+<li><strong>«Экс-Apple сеньор 5 лет писал Discord как нативное Mac-приложение на Swift»</strong> — 95 комм. (55 апв.)
+    https://reddit.com/comments/1yjllxp</li>
+<li><strong>«Пару недель учил ИИ рисовать весь мой город Софию — изометрическая карта»</strong> — 25 комм. (50 апв., 18.12)
+    https://reddit.com/comments/1yo61iq</li>
+<li><strong>«9 лет назад начал сайд-проект, в этом году он сделал &gt; $10M ARR»</strong> — 25 комм. (50 апв., 17.12)
+    https://reddit.com/comments/1ynaa1r</li>
+<li><strong>«Теперь все могут строить приложения. Но большинство всё равно не будем»</strong> — 30 комм. (48 апв.)
+    https://reddit.com/comments/1ylghpb</li>
+</ol>
+<h2>r/SideProject — свежее за сегодня (hot-лента)</h2>
+<ul>
+<li>Поста с датой 19.12 в горячей ленте нет — новейшие посты от 18.12: <strong>PisteRadar</strong> (3D-карта 476 курортов, 83 апв., 29 комм.), <strong>«Надеюсь, тренд „I built...“ умрёт»</strong> (73 апв., 70 комм.), <strong>«ИИ рисовал всю Софию — изометрическая карта»</strong> (50 апв., 25 комм.).</li>
+<li>От 17.12 в hot-ленте остались: <strong>RegEx101-история</strong> (513 апв., 90 комм.), <strong>«9 лет сайд-проекта → $10M ARR»</strong> (50 апв.), <strong>«Прототип звука двигателя разросся»</strong> (87 апв.).</li>
+</ul>
+<h2>Наблюдения по r/SideProject</h2>
+<ol>
+<li><strong>«Крошечное устройство + Skydive» продолжает расти</strong>: 561 апв. вчера, сегодня 1105 (2× за сутки) — лучший рост недели, 139 комм. Жанр «аппарат отдаёт Windows-ПК ИИ-агенту» из свежих превратился в главный пост саба недели; для сравнения со «сделанным за выходные» стоит почитать комм.</li>
+<li><strong>«RegEx101, 10 лет спустя»</strong> — свежий жанр, который хорошо возвращает: автор сайд-проекта рассказывает, как за 10 лет «случайно» стал инфраструктурой для миллионов. Пара к нему пост №26 — «9 лет → $10M ARR». Обе истории полезны трезвому взгляду на то, что ваш пет-проект может дорасти сам — и как это обычно выглядит изнутри.</li>
+<li><strong>Контр-тренд «устал от I built...»</strong>: пост «надеюсь, тренд „I built...“ умрёт» за 18.12 с 70 комм. при 73 апвоутах — самая горячая точка саба по отношению к апвоутам. Жанр захлебнулся в запусках, и сообщество это чувствует — практическая метка для вашего портфолио: «I built...»-заголовки без результата уже не тянут читателя сами по себе.</li>
+</ol>
+</article>
+<nav class="paging"><a href="2026-12-17.html">← 2026-12-17</a><span class="cur">2026-12-19</span><span class="empty">→</span></nav>
+<footer class="site"><a href="index.html">⟵ все выпуски</a></footer>
+<script>document.addEventListener('keydown', function(e){
+  if(e.target.tagName==='INPUT')return;
+  var links=document.querySelectorAll('nav.paging a[href]');
+  if(e.key==='ArrowLeft'&&links[0])location.href=links[0].href;
+  if(e.key==='ArrowRight'&&links[links.length-1])location.href=links[links.length-1].href;
+});
+</script>
+
+
+</body>
+</html>
