@@ -1,4 +1,4 @@
-var CACHE='digest-v-20261219-1225';
+var CACHE='digest-v-20261220-1303';
 var CORE=['./','./index.html','./style.css','./theme.js','./search.js',
   './sw-register.js','./manifest.json','./icon-192.png','./icon-512.png'];
 self.addEventListener('install', function(e){
